@@ -1,0 +1,14 @@
+PASS  DBP eligible intersection 445. GRCh37 and GRCh38, both alleles, exposure, WMH and both FinnGen releases agree.
+PASS  SBP eligible intersection 441. GRCh37 and GRCh38, both alleles, exposure, WMH and both FinnGen releases agree.
+PASS  WMH eligible intersection 16. GRCh37 and GRCh38, both alleles, exposure, WMH and both FinnGen releases agree.
+PASS  DBP cross-trait lookup, /10 scaling and EAF. Missing: rs1964703
+PASS  SBP cross-trait lookup, /10 scaling and EAF. Missing: rs73033340, rs72613227, rs79889784, rs1964703
+PASS  Independent EUR BED decoding, 503 people, 824 sites and all 2249 pairs within 10 Mb.
+PASS  24 matrices and BP-only union without within-set or cross-trait conflicts. Maximum joint r2 within 10 Mb = 0.00099712.
+PASS  DBP raw GWAS indexed by genomic marker, 823 matching loci.
+PASS  SBP raw GWAS indexed by genomic marker, 820 matching loci.
+PASS  All 208 independent R Q/Qhet fits (192 standard and 16 additional full-grid fits). Max abs log coefficient discrepancy 7.35e-07, Q discrepancy 5.87e-09.
+PASS  Reconstructed first stages, totals, all 22 paired deletions, 204 single-BP product and difference intervals and 312 WMH intervals. Triple fits contain no marginal products.
+PASS  32 simultaneous BP products using independently refitted conditional first stages. Every 95% CI spans 1. No component-specific claim from marginal estimates.
+Sparse sensitivity sets include 16 to 21 represented chromosomes. The paired jackknife retains the same 22 blocks, including unchanged replicates when a stage has no SNP on one chromosome.
+These checks concern numerical and data integrity. They cannot establish instrument validity, causal identification or independent replication.

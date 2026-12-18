@@ -1,0 +1,10 @@
+MAP,PP common QC 8409434
+above threshold or WMH 95244
+MAP and PP GWS counts 57531 51273
+LD reference matched 94072
+lifted forward; inherited WMH 93427 16
+WMH matched 90102 WMH IVs 16 largest freq diff 0.008722000000000008
+Validated WMH 16 absent set()
+passing 90102
+first and second 509 509 {'MAP': 268, 'PP': 225, 'WMH': 16} both 463
+WMH min info 0.818866

@@ -1,0 +1,111 @@
+AS stroke kept 20 BP kept 426 of 458
+A AS
+AIS stroke kept 21 BP kept 421 of 458
+A AIS
+A SVS
+B R12 VaD
+B R13 VaD
+B R12 Dementia
+B R13 Dementia
+B R13 AD
+B R13 Stroke
+          analysis release        outcome stroke          model      exposure   n  n_str       F     OR  OR_lo  OR_hi   OR_p     lo     hi      p
+     A_stroke_mvmr     R12            VaD     AS      no stroke           DBP 441    0.0 13.9020 1.1382 0.7322 1.7692 0.5484    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS      no stroke           SBP 441    0.0 14.5745 0.9701 0.7215 1.3044 0.8332    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS      no stroke           WMH 441    0.0  3.8662 1.8106 1.3148 2.4934 0.0009    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS           + AS           DBP 460   19.0 14.9660 1.0719 0.6575 1.7476 0.7706    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS           + AS           SBP 460   19.0 12.8661 0.9005 0.7038 1.1521 0.3862    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS           + AS           WMH 460   19.0  3.4278 1.7114 1.1896 2.4621 0.0058    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS           + AS           STR 460   19.0  3.3561 1.5363 1.1258 2.0965 0.0091    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS  WMH + AS only           WMH  34   19.0 25.0557 1.7873 1.2729 2.5096 0.0019    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD     AS  WMH + AS only           STR  34   19.0 24.6831 1.4634 1.0221 2.0951 0.0386    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS      no stroke           DBP 441    0.0 13.9020 1.2189 0.8293 1.7916 0.2973    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS      no stroke           SBP 441    0.0 14.5745 0.9450 0.7315 1.2210 0.6511    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS      no stroke           WMH 441    0.0  3.8662 1.8177 1.3488 2.4497 0.0004    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS           + AS           DBP 460   19.0 14.9660 1.1540 0.7556 1.7624 0.4896    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS           + AS           SBP 460   19.0 12.8661 0.8665 0.7076 1.0611 0.1562    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS           + AS           WMH 460   19.0  3.4278 1.7253 1.2587 2.3650 0.0017    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS           + AS           STR 460   19.0  3.3561 1.5748 1.1574 2.1427 0.0059    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS  WMH + AS only           WMH  34   19.0 25.0557 1.8837 1.2956 2.7387 0.0020    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD     AS  WMH + AS only           STR  34   19.0 24.6831 1.5324 1.1112 2.1131 0.0117    NaN    NaN    NaN
+A_positive_control     NaN  GIGASTROKE AS    NaN            NaN           WMH  15    NaN     NaN 1.1282    NaN    NaN    NaN 0.9761 1.3039    NaN
+     A_stroke_mvmr     R12            VaD    AIS      no stroke           DBP 436    0.0 14.7833 1.1441 0.6747 1.9401 0.6016    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS      no stroke           SBP 436    0.0 15.7061 0.9926 0.7003 1.4069 0.9651    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS      no stroke           WMH 436    0.0  3.8788 1.8559 1.3396 2.5711 0.0007    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS          + AIS           DBP 457   21.0 15.0971 1.1468 0.6891 1.9086 0.5820    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS          + AIS           SBP 457   21.0 12.9251 0.8993 0.6811 1.1875 0.4361    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS          + AIS           WMH 457   21.0  3.5060 1.7671 1.2275 2.5440 0.0038    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS          + AIS           STR 457   21.0  3.4733 1.4257 1.1233 1.8097 0.0055    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS WMH + AIS only           WMH  36   21.0 24.7558 1.8109 1.3217 2.4812 0.0008    NaN    NaN    NaN
+     A_stroke_mvmr     R12            VaD    AIS WMH + AIS only           STR  36   21.0 25.6239 1.3010 1.0173 1.6638 0.0372    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS      no stroke           DBP 436    0.0 14.7833 1.2155 0.7866 1.8781 0.3617    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS      no stroke           SBP 436    0.0 15.7061 0.9627 0.7202 1.2867 0.7877    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS      no stroke           WMH 436    0.0  3.8788 1.8615 1.3789 2.5130 0.0003    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS          + AIS           DBP 457   21.0 15.0971 1.2145 0.7855 1.8779 0.3642    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS          + AIS           SBP 457   21.0 12.9251 0.8747 0.6934 1.1034 0.2441    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS          + AIS           WMH 457   21.0  3.5060 1.7786 1.3040 2.4261 0.0009    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS          + AIS           STR 457   21.0  3.4733 1.4268 1.1363 1.7915 0.0039    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS WMH + AIS only           WMH  36   21.0 24.7558 1.9002 1.3356 2.7033 0.0011    NaN    NaN    NaN
+     A_stroke_mvmr     R13            VaD    AIS WMH + AIS only           STR  36   21.0 25.6239 1.3371 1.0804 1.6547 0.0099    NaN    NaN    NaN
+A_positive_control     NaN GIGASTROKE AIS    NaN            NaN           WMH  15    NaN     NaN 1.1204    NaN    NaN    NaN 0.9667 1.2985    NaN
+A_positive_control     NaN GIGASTROKE SVS    NaN            NaN           WMH  14    NaN     NaN 1.2827    NaN    NaN    NaN 0.8968 1.8345    NaN
+           B_total     R12            VaD    NaN            NaN           DBP 446    NaN     NaN 1.3636    NaN    NaN    NaN 1.1710 1.5879 0.0001
+           B_total     R12            VaD    NaN            NaN           SBP 441    NaN     NaN 1.1168    NaN    NaN    NaN 1.0214 1.2211 0.0153
+    B_marginal_WMH     R12            VaD    NaN            NaN           WMH  16    NaN     NaN 1.7411    NaN    NaN    NaN 1.2726 2.3819 0.0005
+    B_adjusted_WMH     R12            VaD    NaN            NaN     WMH | DBP 408    NaN     NaN 1.6768 1.1615 2.4208 0.0080    NaN    NaN    NaN
+ B_indirect_single     R12            VaD    NaN            NaN           DBP 408    NaN     NaN 1.0950 1.0273 1.1672 0.0075    NaN    NaN    NaN
+    B_adjusted_WMH     R12            VaD    NaN            NaN     WMH | SBP 410    NaN     NaN 1.7264 1.2702 2.3464 0.0013    NaN    NaN    NaN
+ B_indirect_single     R12            VaD    NaN            NaN           SBP 410    NaN     NaN 1.0511 1.0163 1.0871 0.0057    NaN    NaN    NaN
+    B_adjusted_WMH     R12            VaD    NaN            NaN WMH | DBP+SBP 473    NaN     NaN 1.7730 1.2942 2.4290 0.0011    NaN    NaN    NaN
+  B_indirect_joint     R12            VaD    NaN            NaN           DBP 473    NaN     NaN 1.0555 0.9428 1.1818 0.3311    NaN    NaN    NaN
+  B_indirect_joint     R12            VaD    NaN            NaN           SBP 473    NaN     NaN 1.0344 0.9646 1.1093 0.3253    NaN    NaN    NaN
+           B_total     R13            VaD    NaN            NaN           DBP 446    NaN     NaN 1.3580    NaN    NaN    NaN 1.1802 1.5626 0.0000
+           B_total     R13            VaD    NaN            NaN           SBP 441    NaN     NaN 1.1021    NaN    NaN    NaN 1.0143 1.1974 0.0218
+    B_marginal_WMH     R13            VaD    NaN            NaN           WMH  16    NaN     NaN 1.7911    NaN    NaN    NaN 1.2725 2.5211 0.0008
+    B_adjusted_WMH     R13            VaD    NaN            NaN     WMH | DBP 408    NaN     NaN 1.6985 1.1772 2.4508 0.0067    NaN    NaN    NaN
+ B_indirect_single     R13            VaD    NaN            NaN           DBP 408    NaN     NaN 1.0975 1.0275 1.1722 0.0079    NaN    NaN    NaN
+    B_adjusted_WMH     R13            VaD    NaN            NaN     WMH | SBP 410    NaN     NaN 1.8084 1.3541 2.4153 0.0004    NaN    NaN    NaN
+ B_indirect_single     R13            VaD    NaN            NaN           SBP 410    NaN     NaN 1.0556 1.0193 1.0931 0.0041    NaN    NaN    NaN
+    B_adjusted_WMH     R13            VaD    NaN            NaN WMH | DBP+SBP 473    NaN     NaN 1.7572 1.3089 2.3591 0.0007    NaN    NaN    NaN
+  B_indirect_joint     R13            VaD    NaN            NaN           DBP 473    NaN     NaN 1.0546 0.9435 1.1789 0.3318    NaN    NaN    NaN
+  B_indirect_joint     R13            VaD    NaN            NaN           SBP 473    NaN     NaN 1.0339 0.9666 1.1058 0.3147    NaN    NaN    NaN
+           B_total     R12       Dementia    NaN            NaN           DBP 446    NaN     NaN 1.0446    NaN    NaN    NaN 0.9689 1.1263 0.2555
+           B_total     R12       Dementia    NaN            NaN           SBP 441    NaN     NaN 0.9738    NaN    NaN    NaN 0.9311 1.0184 0.2450
+    B_marginal_WMH     R12       Dementia    NaN            NaN           WMH  16    NaN     NaN 1.2580    NaN    NaN    NaN 1.0492 1.5083 0.0132
+    B_adjusted_WMH     R12       Dementia    NaN            NaN     WMH | DBP 408    NaN     NaN 1.2429 1.0443 1.4793 0.0168    NaN    NaN    NaN
+ B_indirect_single     R12       Dementia    NaN            NaN           DBP 408    NaN     NaN 1.0389 1.0072 1.0716 0.0181    NaN    NaN    NaN
+    B_adjusted_WMH     R12       Dementia    NaN            NaN     WMH | SBP 410    NaN     NaN 1.3019 1.0971 1.5448 0.0042    NaN    NaN    NaN
+ B_indirect_single     R12       Dementia    NaN            NaN           SBP 410    NaN     NaN 1.0244 1.0054 1.0437 0.0139    NaN    NaN    NaN
+    B_adjusted_WMH     R12       Dementia    NaN            NaN WMH | DBP+SBP 473    NaN     NaN 1.3054 1.1177 1.5245 0.0018    NaN    NaN    NaN
+  B_indirect_joint     R12       Dementia    NaN            NaN           DBP 473    NaN     NaN 1.0255 0.9721 1.0818 0.3389    NaN    NaN    NaN
+  B_indirect_joint     R12       Dementia    NaN            NaN           SBP 473    NaN     NaN 1.0159 0.9836 1.0492 0.3224    NaN    NaN    NaN
+           B_total     R13       Dementia    NaN            NaN           DBP 446    NaN     NaN 1.0225    NaN    NaN    NaN 0.9534 1.0966 0.5336
+           B_total     R13       Dementia    NaN            NaN           SBP 441    NaN     NaN 0.9749    NaN    NaN    NaN 0.9344 1.0172 0.2410
+    B_marginal_WMH     R13       Dementia    NaN            NaN           WMH  16    NaN     NaN 1.2743    NaN    NaN    NaN 1.0669 1.5220 0.0075
+    B_adjusted_WMH     R13       Dementia    NaN            NaN     WMH | DBP 408    NaN     NaN 1.2376 1.0392 1.4739 0.0192    NaN    NaN    NaN
+ B_indirect_single     R13       Dementia    NaN            NaN           DBP 408    NaN     NaN 1.0381 1.0056 1.0717 0.0234    NaN    NaN    NaN
+    B_adjusted_WMH     R13       Dementia    NaN            NaN     WMH | SBP 410    NaN     NaN 1.3206 1.1286 1.5453 0.0014    NaN    NaN    NaN
+ B_indirect_single     R13       Dementia    NaN            NaN           SBP 410    NaN     NaN 1.0257 1.0071 1.0446 0.0089    NaN    NaN    NaN
+    B_adjusted_WMH     R13       Dementia    NaN            NaN WMH | DBP+SBP 473    NaN     NaN 1.2896 1.1063 1.5034 0.0024    NaN    NaN    NaN
+  B_indirect_joint     R13       Dementia    NaN            NaN           DBP 473    NaN     NaN 1.0243 0.9729 1.0784 0.3433    NaN    NaN    NaN
+  B_indirect_joint     R13       Dementia    NaN            NaN           SBP 473    NaN     NaN 1.0151 0.9846 1.0467 0.3180    NaN    NaN    NaN
+           B_total     R13             AD    NaN            NaN           DBP 446    NaN     NaN 0.9578    NaN    NaN    NaN 0.8777 1.0451 0.3326
+           B_total     R13             AD    NaN            NaN           SBP 441    NaN     NaN 0.9367    NaN    NaN    NaN 0.8912 0.9845 0.0100
+    B_marginal_WMH     R13             AD    NaN            NaN           WMH  16    NaN     NaN 1.1519    NaN    NaN    NaN 0.9278 1.4300 0.2001
+    B_adjusted_WMH     R13             AD    NaN            NaN     WMH | DBP 408    NaN     NaN 1.1458 0.9024 1.4548 0.2491    NaN    NaN    NaN
+ B_indirect_single     R13             AD    NaN            NaN           DBP 408    NaN     NaN 1.0242 0.9812 1.0691 0.2596    NaN    NaN    NaN
+    B_adjusted_WMH     R13             AD    NaN            NaN     WMH | SBP 410    NaN     NaN 1.2526 0.9661 1.6240 0.0857    NaN    NaN    NaN
+ B_indirect_single     R13             AD    NaN            NaN           SBP 410    NaN     NaN 1.0208 0.9939 1.0484 0.1242    NaN    NaN    NaN
+    B_adjusted_WMH     R13             AD    NaN            NaN WMH | DBP+SBP 473    NaN     NaN 1.2094 0.9567 1.5289 0.1064    NaN    NaN    NaN
+  B_indirect_joint     R13             AD    NaN            NaN           DBP 473    NaN     NaN 1.0181 0.9805 1.0572 0.3326    NaN    NaN    NaN
+  B_indirect_joint     R13             AD    NaN            NaN           SBP 473    NaN     NaN 1.0113 0.9806 1.0429 0.4564    NaN    NaN    NaN
+           B_total     R13         Stroke    NaN            NaN           DBP 446    NaN     NaN 1.4851    NaN    NaN    NaN 1.3927 1.5836 0.0000
+           B_total     R13         Stroke    NaN            NaN           SBP 441    NaN     NaN 1.2928    NaN    NaN    NaN 1.2451 1.3424 0.0000
+    B_marginal_WMH     R13         Stroke    NaN            NaN           WMH  16    NaN     NaN 1.1280    NaN    NaN    NaN 0.9710 1.3104 0.1151
+    B_adjusted_WMH     R13         Stroke    NaN            NaN     WMH | DBP 408    NaN     NaN 1.3175 1.0720 1.6193 0.0112    NaN    NaN    NaN
+ B_indirect_single     R13         Stroke    NaN            NaN           DBP 408    NaN     NaN 1.0496 1.0117 1.0889 0.0123    NaN    NaN    NaN
+    B_adjusted_WMH     R13         Stroke    NaN            NaN     WMH | SBP 410    NaN     NaN 1.3031 1.0699 1.5872 0.0109    NaN    NaN    NaN
+ B_indirect_single     R13         Stroke    NaN            NaN           SBP 410    NaN     NaN 1.0245 1.0052 1.0441 0.0150    NaN    NaN    NaN
+    B_adjusted_WMH     R13         Stroke    NaN            NaN WMH | DBP+SBP 473    NaN     NaN 1.3325 1.0677 1.6630 0.0136    NaN    NaN    NaN
+  B_indirect_joint     R13         Stroke    NaN            NaN           DBP 473    NaN     NaN 1.0275 0.9757 1.0820 0.2878    NaN    NaN    NaN
+  B_indirect_joint     R13         Stroke    NaN            NaN           SBP 473    NaN     NaN 1.0171 0.9780 1.0578 0.3786    NaN    NaN    NaN

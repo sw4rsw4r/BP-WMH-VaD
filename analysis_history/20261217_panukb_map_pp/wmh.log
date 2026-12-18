@@ -1,0 +1,11 @@
+b'chromosome\tbase_pair_location\teffect_allele\tother_allele\tbeta\tstandard_error\teffect_allele_frequency\tp_value\trsid\tinfo\trs_id\tn\tTEST\tCHISQ\thm_coordinate_conversion\thm_code\tvariant_id\r\n'
+shape: (3, 11)
+┌───────┬──────────┬──────┬──────┬───┬─────────────┬─────────────┬──────────┬─────────┐
+│ chrom ┆ position ┆ ea_w ┆ oa_w ┆ … ┆ rs_w        ┆ rs2_w       ┆ info_w   ┆ n_w     │
+│ ---   ┆ ---      ┆ ---  ┆ ---  ┆   ┆ ---         ┆ ---         ┆ ---      ┆ ---     │
+│ i32   ┆ i32      ┆ str  ┆ str  ┆   ┆ str         ┆ str         ┆ f64      ┆ f64     │
+╞═══════╪══════════╪══════╪══════╪═══╪═════════════╪═════════════╪══════════╪═════════╡
+│ 1     ┆ 15777    ┆ G    ┆ A    ┆ … ┆ rs2691317   ┆ rs568149713 ┆ 0.354422 ┆ 37322.0 │
+│ 1     ┆ 15850    ┆ A    ┆ G    ┆ … ┆ rs575961614 ┆ rs141098572 ┆ 0.485734 ┆ 37322.0 │
+│ 1     ┆ 16949    ┆ C    ┆ A    ┆ … ┆ rs199745162 ┆ rs199745162 ┆ 0.463087 ┆ 37322.0 │
+└───────┴──────────┴──────┴──────┴───┴─────────────┴─────────────┴──────────┴─────────┘ 8338138

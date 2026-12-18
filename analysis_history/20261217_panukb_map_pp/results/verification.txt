@@ -1,0 +1,7 @@
+MAP: 555 selected allele pairs, frequencies, beta, SE and -log10(P) checked via tabix. MD5 d029ca0eee8150c4085ac3086c81f1cd
+PP: 555 selected allele pairs, frequencies, beta, SE and -log10(P) checked via tabix. MD5 35bacb9889171ede930a3c818dfe7df0
+R13: 481 matched variants incl. 16 WMH instruments; both indirect products checked.
+UKB: 455 matched variants incl. 15 WMH instruments; both indirect products checked.
+indirect_MAP: max R vs Python delta over both cohorts, full data and chromosome deletions: 1.29e-07
+indirect_PP: max R vs Python delta over both cohorts, full data and chromosome deletions: 4.82e-08
+Python 3.12.9, NumPy 2.5.1, SciPy 1.18.1, pandas 3.1.2, polars 2.1.0
