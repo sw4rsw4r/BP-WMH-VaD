@@ -1,0 +1,4 @@
+R version 4.4.3 (2025-02-28 ucrt)
+MendelianRandomization 0.10.0
+Normal bootstrap: 20,000 draws, seed 13, R13 then R12, DBP/SBP/PP in each release
+Exposure units: 10 mm Hg, one input WMH unit. Marginal product. Cov(a,b)=Cov(indirect,total)=0.

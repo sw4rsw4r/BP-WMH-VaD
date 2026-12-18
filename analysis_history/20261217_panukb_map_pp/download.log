@@ -1,0 +1,41 @@
+Ranges 548
+1 / 548 2 MB 0.04 MB/s
+Verified continuous-MAP-both_sexes-auto_medadj_raw.tsv.bgz.tbi 6b209fbdcf6fb5923572fa237df20e47
+16 / 548 128 MB 2.1 MB/s
+32 / 548 262 MB 4.08 MB/s
+48 / 548 397 MB 5.89 MB/s
+64 / 548 531 MB 7.52 MB/s
+80 / 548 665 MB 9.09 MB/s
+96 / 548 799 MB 10.48 MB/s
+112 / 548 933 MB 11.62 MB/s
+128 / 548 1068 MB 12.81 MB/s
+144 / 548 1202 MB 13.78 MB/s
+160 / 548 1336 MB 14.57 MB/s
+176 / 548 1470 MB 15.38 MB/s
+192 / 548 1604 MB 16.15 MB/s
+208 / 548 1739 MB 16.81 MB/s
+224 / 548 1873 MB 17.44 MB/s
+240 / 548 2007 MB 18.2 MB/s
+256 / 548 2141 MB 18.68 MB/s
+Verified continuous-PP-both_sexes-auto_medadj_raw.tsv.bgz.tbi 374bd4646aa8003c1bfb5cc2231f51bb
+272 / 548 2268 MB 19.26 MB/s
+Verified continuous-MAP-both_sexes-auto_medadj_raw.tsv.bgz d029ca0eee8150c4085ac3086c81f1cd
+288 / 548 2402 MB 19.9 MB/s
+304 / 548 2536 MB 20.25 MB/s
+320 / 548 2671 MB 20.77 MB/s
+336 / 548 2805 MB 21.17 MB/s
+352 / 548 2939 MB 21.76 MB/s
+368 / 548 3073 MB 22.02 MB/s
+384 / 548 3207 MB 22.28 MB/s
+400 / 548 3342 MB 22.69 MB/s
+416 / 548 3476 MB 23.22 MB/s
+432 / 548 3610 MB 23.3 MB/s
+448 / 548 3744 MB 23.66 MB/s
+464 / 548 3879 MB 23.99 MB/s
+480 / 548 4013 MB 24.31 MB/s
+496 / 548 4147 MB 24.53 MB/s
+512 / 548 4281 MB 24.63 MB/s
+528 / 548 4415 MB 24.79 MB/s
+544 / 548 4550 MB 25.09 MB/s
+Verified continuous-PP-both_sexes-auto_medadj_raw.tsv.bgz 35bacb9889171ede930a3c818dfe7df0
+Done in 185.3 s

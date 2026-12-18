@@ -1,0 +1,134 @@
+DBP full R12 done
+DBP full R13 done
+DBP 100 R12 done
+DBP 100 R13 done
+DBP 25 R12 done
+DBP 25 R13 done
+DBP nonpal R12 done
+DBP nonpal R13 done
+SBP full R12 done
+SBP full R13 done
+SBP 100 R12 done
+SBP 100 R13 done
+SBP 25 R12 done
+SBP 25 R13 done
+SBP nonpal R12 done
+SBP nonpal R13 done
+DBP+SBP full R12 done
+DBP+SBP full R13 done
+DBP+SBP 100 R12 done
+DBP+SBP 100 R13 done
+DBP+SBP 25 R12 done
+DBP+SBP 25 R13 done
+DBP+SBP nonpal R12 done
+DBP+SBP nonpal R13 done
+          model grid release method   OR    lo   hi        p
+BxWMH       DBP full     R12    IVW 1.47 1.223 1.77 4.15e-05
+1           DBP full     R12  Egger 1.46 1.139 1.86 2.68e-03
+11          DBP full     R12 Median 1.23 0.933 1.61 1.44e-01
+12          DBP full     R12  Lasso 1.38 1.149 1.65 5.18e-04
+BxWMH1      DBP full     R13    IVW 1.49 1.248 1.77 8.69e-06
+13          DBP full     R13  Egger 1.43 1.136 1.81 2.40e-03
+14          DBP full     R13 Median 1.37 1.053 1.78 1.89e-02
+15          DBP full     R13  Lasso 1.29 1.081 1.53 4.55e-03
+BxWMH4      DBP   25     R12    IVW 1.79 1.365 2.35 2.61e-05
+114         DBP   25     R12  Egger 2.12 1.364 3.28 8.16e-04
+115         DBP   25     R12 Median 1.94 1.283 2.94 1.68e-03
+116         DBP   25     R12  Lasso 1.79 1.365 2.35 2.61e-05
+117         DBP   25     R12 cML-DP 1.84 1.314 2.58 3.97e-04
+BxWMH5      DBP   25     R13    IVW 1.85 1.385 2.48 3.24e-05
+118         DBP   25     R13  Egger 2.22 1.387 3.55 8.87e-04
+119         DBP   25     R13 Median 2.33 1.552 3.50 4.50e-05
+120         DBP   25     R13  Lasso 1.70 1.305 2.22 8.32e-05
+121         DBP   25     R13 cML-DP 1.92 1.292 2.87 1.30e-03
+BxWMH8      SBP full     R12    IVW 1.48 1.221 1.80 6.82e-05
+128         SBP full     R12  Egger 1.49 1.158 1.92 2.00e-03
+129         SBP full     R12 Median 1.23 0.923 1.63 1.59e-01
+130         SBP full     R12  Lasso 1.40 1.162 1.70 4.45e-04
+BxWMH9      SBP full     R13    IVW 1.53 1.275 1.83 4.44e-06
+131         SBP full     R13  Egger 1.54 1.216 1.96 3.50e-04
+132         SBP full     R13 Median 1.20 0.918 1.57 1.82e-01
+133         SBP full     R13  Lasso 1.40 1.168 1.67 2.42e-04
+BxWMH12     SBP   25     R12    IVW 1.71 1.322 2.21 4.16e-05
+142         SBP   25     R12  Egger 1.98 1.298 3.03 1.54e-03
+143         SBP   25     R12 Median 1.49 0.983 2.25 6.02e-02
+144         SBP   25     R12  Lasso 1.71 1.322 2.21 4.16e-05
+145         SBP   25     R12 cML-DP 1.67 1.151 2.44 6.99e-03
+BxWMH13     SBP   25     R13    IVW 1.77 1.357 2.32 2.71e-05
+146         SBP   25     R13  Egger 2.00 1.281 3.12 2.28e-03
+147         SBP   25     R13 Median 1.51 1.005 2.27 4.70e-02
+148         SBP   25     R13  Lasso 1.52 1.169 1.97 1.76e-03
+149         SBP   25     R13 cML-DP 1.70 1.111 2.60 1.45e-02
+BxWMH16 DBP+SBP full     R12    IVW 1.51 1.256 1.81 1.02e-05
+156     DBP+SBP full     R12  Egger 1.37 1.081 1.74 9.29e-03
+157     DBP+SBP full     R12 Median 1.31 0.999 1.71 5.08e-02
+158     DBP+SBP full     R12  Lasso 1.42 1.184 1.70 1.45e-04
+BxWMH17 DBP+SBP full     R13    IVW 1.50 1.265 1.77 2.71e-06
+159     DBP+SBP full     R13  Egger 1.38 1.106 1.72 4.35e-03
+160     DBP+SBP full     R13 Median 1.35 1.054 1.73 1.76e-02
+161     DBP+SBP full     R13  Lasso 1.44 1.220 1.70 1.58e-05
+BxWMH20 DBP+SBP   25     R12    IVW 1.74 1.313 2.29 1.07e-04
+170     DBP+SBP   25     R12  Egger 2.47 1.582 3.86 7.10e-05
+171     DBP+SBP   25     R12 Median 2.17 1.430 3.30 2.75e-04
+172     DBP+SBP   25     R12  Lasso 1.62 1.257 2.08 1.91e-04
+173     DBP+SBP   25     R12 cML-DP 1.74 1.185 2.56 4.77e-03
+BxWMH21 DBP+SBP   25     R13    IVW 1.78 1.315 2.41 1.88e-04
+174     DBP+SBP   25     R13  Egger 2.54 1.559 4.13 1.78e-04
+175     DBP+SBP   25     R13 Median 2.12 1.405 3.21 3.49e-04
+176     DBP+SBP   25     R13  Lasso 1.73 1.346 2.23 1.97e-05
+177     DBP+SBP   25     R13 cML-DP 1.79 1.135 2.82 1.23e-02
+                                note
+BxWMH                               
+1        intercept=0.0002264 p=0.911
+11                                  
+12                     valid=401/408
+BxWMH1                              
+13       intercept=0.0008738 p=0.647
+14                                  
+15                     valid=392/408
+BxWMH4                              
+114      intercept=-0.008308 p=0.342
+115                                 
+116                      valid=40/40
+117                        invalid=0
+BxWMH5                              
+118      intercept=-0.008937 p=0.339
+119                                 
+120                      valid=33/40
+121                        invalid=0
+BxWMH8                              
+128     intercept=-0.0001585 p=0.935
+129                                 
+130                    valid=402/410
+BxWMH9                              
+131     intercept=-0.0002141 p=0.906
+132                                 
+133                    valid=399/410
+BxWMH12                             
+142      intercept=-0.007411 p=0.386
+143                                 
+144                      valid=40/40
+145                        invalid=0
+BxWMH13                             
+146       intercept=-0.005912 p=0.51
+147                                 
+148                      valid=36/40
+149                        invalid=0
+BxWMH16                             
+156       intercept=0.002141 p=0.235
+157                                 
+158                    valid=459/473
+BxWMH17                             
+159        intercept=0.001882 p=0.26
+160                                 
+161                    valid=468/473
+BxWMH20                             
+170      intercept=-0.01787 p=0.0518
+171                                 
+172                      valid=38/40
+173                        invalid=0
+BxWMH21                             
+174      intercept=-0.01792 p=0.0731
+175                                 
+176                      valid=35/40
+177                        invalid=0
