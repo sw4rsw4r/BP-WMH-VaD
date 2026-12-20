@@ -2,12 +2,14 @@
 # Instrument sets are those fixed in 20261215_bp_wmh_mvmr/results/matrices.tsv.
 # BP columns are per 10 mmHg; WMH on the deposited scale; outcome log OR.
 suppressPackageStartupMessages(library(MendelianRandomization))
-root <- "G:/projects/dementia"
+script <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))
+if (length(script) != 1L) stop("Run with Rscript --vanilla C_robust_mvmr.R")
+root <- normalizePath(file.path(dirname(script), "../../.."), mustWork = TRUE)
 m <- read.delim(file.path(root, "analysis_history/20261215_bp_wmh_mvmr/results/matrices.tsv"))
 out <- file.path(root, "analysis_history/20261216_reviewer_analyses/results/C_robust_mvmr.tsv")
 rows <- list()
-add <- function(model, grid, ep, method, est, se, lo, hi, p, extra = "") {
-  rows[[length(rows) + 1]] <<- data.frame(model, grid, release = ep, method, n = NA,
+add <- function(model, grid, ep, method, est, se, lo, hi, p, extra = "NA") {
+  rows[[length(rows) + 1]] <<- data.frame(model, grid, release = ep, method, n = nrow(d),
     b = est, se = se, OR = exp(est), lo = exp(lo), hi = exp(hi), p = p, note = extra)
 }
 for (model in c("DBP", "SBP", "DBP+SBP")) {

@@ -11,7 +11,7 @@ import urllib.request
 import zlib
 from pathlib import Path
 
-ROOT = Path(r"G:\projects\dementia")
+ROOT = Path(__file__).resolve().parents[3]
 HIST = ROOT / "analysis_history" / "20261027_if_upgrade_checks"
 OUT = HIST / "results" / "ukb_f01_tabix.tsv"
 URL = (
@@ -162,6 +162,7 @@ def inflate_bgzip(data, skip):
 
 def header_and_index():
     cache = HIST / "results" / "GCST90473240.h.tsv.gz.tbi"
+    cache.parent.mkdir(exist_ok=True, parents=True)
     if not cache.exists() or cache.stat().st_size < 1000:
         urllib.request.urlretrieve(TBI, cache)
     index = parse_tbi(cache.read_bytes())

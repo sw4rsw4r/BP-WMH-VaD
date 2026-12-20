@@ -6,11 +6,13 @@ and both alleles; palindromic variants are additionally checked by frequency.
 """
 from pathlib import Path
 import gzip
+import os
 import numpy as np
 import pandas as pd
 
-ROOT = Path(r"G:/projects/dementia")
+ROOT = Path(__file__).resolve().parents[3]
 DATA = ROOT / "data"
+LD_REF = Path(os.environ.get("BP_WMH_LD_REF", DATA / "ld_ref"))
 HIST = ROOT / "analysis_history"
 RUN = HIST / "20261216_reviewer_analyses"
 RES = RUN / "results"
@@ -126,7 +128,7 @@ def bim_lookup(keys):
     """hg19 (chr,pos) -> rows of the 1000 Genomes EUR panel."""
     want = {(str(c), str(p)) for c, p in keys}
     rows = []
-    with (DATA / "ld_ref/EUR.bim").open() as f:
+    with (LD_REF / "EUR.bim").open() as f:
         for i, line in enumerate(f):
             c, name, _, p, a1, a2 = line.split()
             if (c, p) in want:
@@ -135,7 +137,7 @@ def bim_lookup(keys):
 
 
 def genotypes(idx):
-    ref = DATA / "ld_ref/EUR"
+    ref = LD_REF / "EUR"
     n = sum(1 for line in ref.with_suffix(".fam").read_bytes().splitlines() if line.strip())
     size = (n + 3) // 4
     g = {}

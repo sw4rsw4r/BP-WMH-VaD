@@ -6,8 +6,9 @@ that matching on both alleles happens downstream. Usage:
     python -E -P G_fetch_ukb.py [extra_keys.tsv with chrom, position]
 """
 import sys
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261216_reviewer_analyses/scripts")
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261027_if_upgrade_checks/scripts")
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "20261027_if_upgrade_checks/scripts"))
 from concurrent.futures import ThreadPoolExecutor
 from common import *
 import fetch_ukb_tabix as tb

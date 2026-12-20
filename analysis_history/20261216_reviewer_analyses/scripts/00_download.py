@@ -1,7 +1,7 @@
 """Download public GWAS Catalog summary statistics approved by the author on 2026-12-16."""
 import hashlib, time, urllib.request, sys
 from pathlib import Path
-ROOT = Path(r"G:/projects/dementia/data/GWAS/external_20261216")
+ROOT = Path(__file__).resolve().parents[3] / "data/GWAS/external_20261216"
 B = "https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/"
 FILES = [
     (B + "GCST007001-GCST008000/GCST007098/gera-dbp.tsv.gz", ROOT / "gera_dbp/gera-dbp.tsv.gz"),
@@ -12,6 +12,7 @@ FILES = [
     (B + "GCST90566001-GCST90567000/GCST90566691/GCST90566691.tsv.gz-meta.yaml", ROOT / "wmh_GCST90566691/raw-meta.yaml"),
 ]
 for url, out in FILES:
+    out.parent.mkdir(exist_ok=True, parents=True)
     if out.exists() and out.stat().st_size > 0:
         print("exists", out); continue
     tmp = out.with_suffix(out.suffix + ".part")

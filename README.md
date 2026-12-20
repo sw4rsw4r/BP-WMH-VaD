@@ -1,6 +1,6 @@
 # BP-WMH-VaD
 
-This repository contains all the scripts and comments needed to download the required data and regenerate the figures and tables presented in our research.
+This repository contains Mendelian randomization code, instrument-level summary data and analysis results for the study of blood pressure, white matter hyperintensities and vascular dementia.
 
 No individual-level data are included.
 
@@ -8,7 +8,7 @@ No individual-level data are included.
 
 ## Hypertension Research submission (December 2026)
 
-The manuscript *White matter hyperintensities may partly mediate the association between genetically predicted blood pressure and vascular dementia* revises and extends the September 2026 snapshot above (preprint: https://doi.org/10.21203/rs.3.rs-11236498/v1). The overview HTML covers the September snapshot. The analyses added since then are in `analysis_history/`:
+The manuscript *White matter hyperintensities may partly mediate the association between genetically predicted blood pressure and vascular dementia* revises and extends the September 2026 snapshot above (preprint: https://doi.org/10.21203/rs.3.rs-11236498/v1). The overview HTML covers the September snapshot. The analyses added since then are in the folders below.
 
 | Folder | Content | Used in |
 |---|---|---|
@@ -17,11 +17,41 @@ The manuscript *White matter hyperintensities may partly mediate the association
 | `20261027_if_upgrade_checks` | Sample-overlap bias bounds for the first step and an early UK Biobank F01 lookup | Table S2A |
 | `20261104_method_robust_twostep` | Alternative first-step estimators (weighted median, penalized and robust IVW) | Table S2B |
 | `20261105_indirect_dependence_bound` | Bound on the product interval under correlated errors between steps | Earlier check, not reported |
-| `20261216_reviewer_analyses` | Genetic liability to stroke (GIGASTROKE), other FinnGen outcomes, pleiotropy-robust multivariable estimators (MendelianRandomization 0.10.0), UK Biobank replication and meta-analysis, a second WMH analysis and a first step from GERA | Table 2, Tables S8–S12 |
-| `20261217_panukb_map_pp` | Post hoc analysis of mean arterial pressure and pulse pressure from Pan-UK Biobank | Tables S13–S14 |
-| `20261217_map_pp_contrasts` | MAP–PP contrasts and sample checks | Table S14, Discussion |
+| `20261216_reviewer_analyses` | Genetic liability to stroke (GIGASTROKE), other FinnGen outcomes, pleiotropy-robust multivariable estimators (MendelianRandomization 0.10.0), cohort-specific FinnGen R13 and UK Biobank estimates, a second WMH analysis and a first step from GERA | Table 2, Tables S8–S12 |
+| `20261217_panukb_map_pp` | Post hoc analysis using the Pan-UK Biobank MAP and PP GWAS | Table 2, Tables S13–S14 |
+| `20261217_map_pp_contrasts` | Reparameterization of existing DBP and SBP coefficients | Additional analysis outside the submitted tables |
 
 `scripts/plot_hr_figures.py` redraws Figures 1–2 and the graphical abstract in `figures/` from the saved estimates (`python scripts/plot_hr_figures.py`).
+
+### December revision · reproducing the results
+
+The two outcome samples are distinct, but the BP-to-WMH coefficients are shared. Their indirect estimates can therefore be correlated. Table S11 reports the two sets of estimates separately. The UK Biobank values are based on the outcome-specific models, including t(21) limits for multivariable and indirect estimates. The harmonized UK Biobank F01 index used for these analyses lacked chromosome 4.
+
+| Reported analysis | Input or output files |
+|---|---|
+| S4A · exclude palindromes | [Marginal estimates](analysis_history/20261112_claude_if_checks/results/sensitivity_ivw.tsv) and [products](analysis_history/20261112_claude_if_checks/results/sensitivity_products.tsv), scenario `no_palindromes` |
+| S4B · remove BP-associated WMH instruments | [10- and 9-variant models](analysis_history/20261215_bp_wmh_mvmr/results/s4b_mediator_checks.tsv) |
+| S4C · additional R13 checks | [Median and MR-Egger](analysis_history/20261215_bp_wmh_mvmr/results/s4c_robust.tsv) and [leave-one-out](analysis_history/20261215_bp_wmh_mvmr/results/s4c_leave_one_out.tsv) |
+| Table 2 · primary and supporting estimates | [Results](analysis_history/20261216_reviewer_analyses/results/E_primary_table.tsv) including the second WMH analysis, GERA and the exploratory MAP models |
+| S10 · robust estimators | [Package intervals](analysis_history/20261216_reviewer_analyses/results/C_robust_mvmr.tsv) from MendelianRandomization. The n column counts all instruments in the model. |
+| S11 · outcome samples | [Cohort estimates](analysis_history/20261216_reviewer_analyses/results/G_cohort_estimates.tsv) with variant counts and 95% intervals for each cohort |
+| S13 · joint MAP and PP | [Full models](analysis_history/20261217_panukb_map_pp/results/main.tsv) and [instrument selection](analysis_history/20261217_panukb_map_pp/results/model_variants.tsv) |
+| S14 · sensitivity of MAP | [Model and variant changes](analysis_history/20261217_panukb_map_pp/results/sensitivity.tsv), including `common_all` for the MAP versus PP test, [step-specific restrictions](analysis_history/20261217_panukb_map_pp/results/stage_split.tsv) and [projected Anderson–Rubin tests](analysis_history/20261217_panukb_map_pp/results/strict_AR.tsv) |
+
+Run these commands from the repository root using the deposited inputs. The Python scripts for Tables S4 and S11 use harmonized inputs and require no raw genome-wide summary files. The R fit of the robust estimators in S4C requires MendelianRandomization.
+
+```sh
+python analysis_history/20261215_bp_wmh_mvmr/table_s4.py
+Rscript --vanilla analysis_history/20261215_bp_wmh_mvmr/table_s4c.R
+python analysis_history/20261216_reviewer_analyses/scripts/G_analysis.py
+(cd analysis_history/20261217_panukb_map_pp && python fit.py && python sensitivity_check.py && Rscript --vanilla check.R)
+python analysis_history/20261216_reviewer_analyses/scripts/E_primary.py
+python scripts/check_revision.py
+```
+
+For a full refit of the reviewer analyses, first place the 503-participant 1000 Genomes EUR panel (`EUR.bed`, `EUR.bim`, `EUR.fam`) in `data/ld_ref/` or set `BP_WMH_LD_REF` to its directory. From `analysis_history/20261216_reviewer_analyses/scripts/` run `python AB_analysis.py`, `python FH_analysis.py` and `Rscript --vanilla C_robust_mvmr.R` before updating the cohort and Table 2 files. The primary analysis has its own [refit instructions](analysis_history/20261215_bp_wmh_mvmr/README_ko.md) and [independent checks](analysis_history/20261215_bp_wmh_mvmr/weak/README.md).
+
+To rebuild the Pan-UK Biobank inputs from genome-wide files, follow the [source and preparation steps](analysis_history/20261217_panukb_map_pp/README_ko.md). The source preparation scripts create the source directory and retrieve the F01 index if it is missing. Run the UK Biobank lookup only when rebuilding the inputs. The supplied variant matrix suffices for the analysis above.
 
 Additional public summary statistics used in this revision:
 
@@ -34,7 +64,7 @@ Additional public summary statistics used in this revision:
 
 Notes:
 
-- Software: R 4.4.3 with MendelianRandomization 0.10.0, data.table, dplyr and readr; Python 3.12 with NumPy, SciPy, pandas, polars, matplotlib and PyMuPDF.
-- The scripts were run from the original project folder and some use absolute paths beginning with `G:/projects/dementia/`. Replace that prefix with the path of this repository.
+- Software: R 4.4.3 with MendelianRandomization 0.10.0, data.table, dplyr and readr; Python 3.12 with NumPy, SciPy, pandas, polars, matplotlib and PyMuPDF. Rebuilding the Pan-UK Biobank inputs also uses requests and pyliftover (required by select_ivs.py, including when imported by fit.py).
+- Some older scripts use absolute paths beginning with `G:/projects/dementia/`. Replace that prefix with the path of this repository.
 - Large intermediate files are not stored: `*.parquet` and `eligible.tsv` in `20261217_panukb_map_pp/results/` (rebuilt by `extract.py`, `wmh_extract.py`, `overlap.py` and `select_ivs.py`) and the tabix index in `20261027_if_upgrade_checks/results/`.
 - `README_ko.md` files are working notes in Korean.

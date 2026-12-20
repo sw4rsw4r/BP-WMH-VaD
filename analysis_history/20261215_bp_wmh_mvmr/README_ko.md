@@ -1,6 +1,6 @@
 # 혈압을 보정해도 뇌백질 고신호를 거치는 경로가 남는가
 
-2026년 12월 15일 · [수정 원고 및 보충자료](../../manuscript/revision_20261215/) · [주요 결과 그림](results/Figure2.pdf)
+2026년 12월 15일 · [12월 분석 및 표별 안내](../../README.md) · [주요 결과 그림](results/Figure2.pdf)
 
 **혈압을 보정한 뒤에도 뇌백질 고신호(WMH)와 혈관성 치매의 연관성은 남았다.** 이완기혈압(DBP)과 수축기혈압(SBP)을 하나씩 다루면 WMH를 통한 간접효과도 관찰된다. 두 혈압을 처음부터 동시에 분석하면 각 혈압에 고유한 간접효과의 신뢰구간은 모두 1을 포함한다. 공통된 혈압 경로가 일부 기여할 가능성이 있어 제목을 *White matter hyperintensities may partly mediate the association between genetically predicted blood pressure and vascular dementia*로 정했다.
 
@@ -54,8 +54,7 @@
 
 ```powershell
 $env:LC_ALL = 'C'
-$env:PATH = 'D:/Research/CondaEnvs/clusteringIV/Library/bin;' + $env:PATH
-$rs = 'D:/Research/CondaEnvs/clusteringIV/Lib/R/bin/Rscript.exe'
+$rs = 'Rscript'
 $old = 'analysis_history/20261112_claude_if_checks/scripts'
 $mv = 'analysis_history/20261215_bp_wmh_mvmr'
 python -B "$old/extract_r13_and_drug.py"
@@ -73,4 +72,15 @@ python -B "$mv/marginal_figure.py"
 python -B "$mv/figure.py"
 ```
 
-그림 1의 기존 가중 중앙값 및 MR-Egger 수치는 기존 그림 스크립트에서 불러온다. 같은 스크립트의 IVW 수치가 재산출 결과와 일치하는지 검사한다. [그림 1 수치](results/figure1.tsv)와 [그림 2 수치](results/figure2.tsv)를 별도로 저장했다. 보충자료의 일본 연구와 영국 바이오뱅크 비교 등은 기존 프로젝트와 [검토 당시 자료](../../manuscript_review_20261215/)를 사용한다. [수정 원고 생성 폴더](../../manuscript/revision_20261215/build/)의 build_main.py, supp_build.py, cover_draft.py를 실행하면 해당 Word 문서가 갱신된다. export_main.py는 로컬 Microsoft Word를 이용하며 문서 이름을 인수로 받는다. check_revision.py로 그림 원본, 표, 제목 및 주요 수치를 대조하고 supp_build.py --check 및 cover_draft.py --check로 각각의 PDF를 검사한다. 문서 작성에 python-docx, pypdf, Pillow, PDF 내보내기에 pywin32와 PyMuPDF가 필요하다. 기존 11월 제출용 폴더나 외부 저장소는 갱신하지 않았다.
+그림 1에 사용한 가중 중앙값과 MR-Egger 수치는 기존 그림 스크립트에서 읽고 IVW 수치는 재계산해 비교한다. [그림 1 수치](results/figure1.tsv)와 [그림 2 수치](results/figure2.tsv)를 이용하는 최종 그림 코드는 [plot_hr_figures.py](../../scripts/plot_hr_figures.py)이다.
+
+### 보충표 S4
+
+저장소 최상위 폴더에서 아래 명령을 실행한다. S4A는 11월에 정렬한 결과의 `no_palindromes` 행을 사용한다. S4B는 첫 단계는 그대로 두고 두 번째 단계에서 혈압 관련 WMH 변이 6개를 제외한다. 혈압 자료가 없는 rs1964703까지 뺀 모형도 계산한다. S4C는 R13에서 변이를 하나씩 제외한 결과와 가중 중앙값 및 MR-Egger 추정치를 확인한다.
+
+```sh
+python analysis_history/20261215_bp_wmh_mvmr/table_s4.py
+Rscript --vanilla analysis_history/20261215_bp_wmh_mvmr/table_s4c.R
+```
+
+[10개 및 9개 변이 모형](results/s4b_mediator_checks.tsv) · [변이별 제외 분석](results/s4c_leave_one_out.tsv) · [대안 추정법](results/s4c_robust.tsv)

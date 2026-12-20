@@ -10,14 +10,12 @@ Secondary	SBP: second step b	VaD OR per unit WMH | SBP (Qhet)	FinnGen R13	1.8084
 Secondary	SBP: indirect effect	indirect OR per 10 mmHg SBP = exp(a x b)	FinnGen R13	1.0555626231595892	1.0193338509846313	1.0930790244386301	chromosome jackknife, t21
 Sensitivity: earlier release	DBP: indirect effect	exp(a x b)	FinnGen R12 (overlapping)	1.0950062463172727	1.0272730493057098	1.167205428278512	
 Replication: external outcome	DBP: indirect effect	exp(a x b)	UK Biobank F01 (2,074 cases)	1.097605324440508	1.0096632867517525	1.1932071454395305	UKB overlaps exposure GWAS
-Replication: external outcome	DBP: indirect effect	fixed-effect meta	FinnGen R13 + UKB	1.0975288409503279	1.0453234609510882	1.152341453832665	Q p=1.00
 Sensitivity: earlier release	SBP: indirect effect	exp(a x b)	FinnGen R12 (overlapping)	1.0510979117356842	1.0162886051934075	1.0870994857261664	
 Replication: external outcome	SBP: indirect effect	exp(a x b)	UK Biobank F01 (2,074 cases)	1.0525682284081204	1.0088253149042894	1.098207845388296	UKB overlaps exposure GWAS
-Replication: external outcome	SBP: indirect effect	fixed-effect meta	FinnGen R13 + UKB	1.0543527874056682	1.0278910480480636	1.0814957503726812	Q p=0.91
 Sensitivity: joint BP	WMH | DBP+SBP	VaD OR per unit WMH (Qhet)	FinnGen R13	1.757201997978898	1.3088589902554704	2.359122628709106	F=3.74; AR 1.018-3.187
 Sensitivity: joint BP	DBP: indirect (both steps joint)	exp(a|other x b|both)	FinnGen R13	1.0546475168698037	0.9434883289923761	1.1789031731081763	
 Sensitivity: joint BP	SBP: indirect (both steps joint)	exp(a|other x b|both)	FinnGen R13	1.033877697929658	0.9666242081140795	1.105810391777586	
-Replication: external outcome	WMH | DBP+SBP	fixed-effect meta	FinnGen R13 + UKB	1.784388501980192	1.4399155752412198	2.211270147186033	UKB alone 1.825 (1.302-2.559)
+Replication: external outcome	WMH | DBP+SBP	VaD OR per unit WMH (Qhet)	UK Biobank F01	1.8254207059108796	1.2755247690582077	2.612384200134739	chromosome jackknife, t21
 Sensitivity: pleiotropy-robust MVMR	WMH | DBP (full BP variants)	IVW	FinnGen R13	1.48506971718192	1.24755110855051	1.76780898976814	
 Sensitivity: pleiotropy-robust MVMR	WMH | DBP (full BP variants)	Egger	FinnGen R13	1.43275937998205	1.13586834731974	1.80725120633078	intercept=0.0008738 p=0.647
 Sensitivity: pleiotropy-robust MVMR	WMH | DBP (full BP variants)	Median	FinnGen R13	1.3674233148854	1.05313031848198	1.77551295340869	
@@ -62,3 +60,7 @@ Specificity	Stroke: total DBP	OR	FinnGen R13	1.4850837537595276	1.39273742415466
 Specificity	Stroke: marginal_WMH WMH	OR	FinnGen R13	1.1280384217404045	0.9710381585182715	1.310422942456014	
 Specificity	Stroke: adjusted_WMH WMH | DBP+SBP	OR	FinnGen R13	1.3325325510672672	1.0677301334975802	1.663007293647635	
 Specificity	Stroke: indirect_single DBP	OR	FinnGen R13	1.049613454552837	1.011708738921154	1.088938309609876	
+Sensitivity	DBP: indirect effect	exp(a x b)	FinnGen R13	1.1350797562942967	1.061578931648633	1.2136695772100754	Second WMH analysis
+Sensitivity	DBP: indirect effect	exp(a x b)	FinnGen R13	1.0926577682642653	0.9708857889651631	1.2297028261385787	GERA first step
+Exploratory	MAP at fixed PP	exp(a x b)	R13	1.0813330373724517	1.0211019390315055	1.1451169496575153	Pan-UK Biobank MAP and PP GWAS
+Exploratory	MAP at fixed PP	exp(a x b)	UKB	1.0827298390139553	1.0264527444555536	1.1420924252221603	Pan-UK Biobank MAP and PP GWAS

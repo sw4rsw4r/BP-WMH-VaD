@@ -5,7 +5,8 @@ Output
   results/lookup_all.tsv     every needed variant x source, aligned to its effect allele
 """
 import sys
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261216_reviewer_analyses/scripts")
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from concurrent.futures import ProcessPoolExecutor
 from common import *
 
