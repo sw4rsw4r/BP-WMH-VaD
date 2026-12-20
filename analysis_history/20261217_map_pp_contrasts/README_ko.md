@@ -1,6 +1,6 @@
 # 평균동맥압과 맥압으로 다시 본 혈압과 백질 고신호, 혈관성 치매의 관계
 
-2026년 12월 17일 탐색 분석. 투고 원고와 기존 분석 파일은 변경하지 않았다.
+2026년 12월 17일에 기존 DBP와 SBP의 공동 모형을 변환한 별도 탐색 분석이다. 투고 원고의 표 2 및 보충표 S13과 S14에는 [Pan-UK Biobank의 MAP 및 PP GWAS를 이용한 분석](../20261217_panukb_map_pp/README_ko.md)을 사용했다.
 
 ## 질문과 결과
 
@@ -39,4 +39,3 @@ python -B analysis_history/20261217_map_pp_contrasts/compare.py
 ```
 
 [기본 결과](primary_contrasts.tsv) · [민감도 분석](sensitivity.tsv) · [두 간접 OR의 비교](paired_comparison.tsv) · [잭나이프 반복값](jackknife.tsv) · [기존 GWAS의 표본 수 대조](sample_check.tsv)
-

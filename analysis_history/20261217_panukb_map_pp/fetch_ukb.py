@@ -44,8 +44,8 @@ if __name__=='__main__':
     done=pd.read_table(saved,dtype=str)
     new=[k for k in sorted(keys) if f'{k[0]}:{k[1]}' not in set(done['query'])]
     print(len(keys),'needed',len(new),'new lookups',flush=True)
-    index=tb.parse_tbi((tb.HIST/'results/GCST90473240.h.tsv.gz.tbi').read_bytes())
-    cols=tb.inflate_bgzip(http(0,65536),0).splitlines()[0].decode().lstrip('#').split('\t')
+    header, index = tb.header_and_index()
+    cols = header.lstrip('#').split('\t')
     assert cols==list(done.columns[1:])
     with saved.open('a',encoding='utf8') as h,ThreadPoolExecutor(8) as pool:
         for i,s in enumerate(pool.map(pull,new),1):

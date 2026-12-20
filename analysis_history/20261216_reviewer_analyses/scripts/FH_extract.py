@@ -4,7 +4,8 @@ UK Biobank-free BP GWAS (GERA; GCST007098 DBP, GCST007095 SBP), plus lookups.
 GERA files report beta and P but no SE; SE is recovered as |beta|/z(P).
 """
 import sys
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261216_reviewer_analyses/scripts")
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from concurrent.futures import ProcessPoolExecutor
 from scipy.stats import norm
 from common import *

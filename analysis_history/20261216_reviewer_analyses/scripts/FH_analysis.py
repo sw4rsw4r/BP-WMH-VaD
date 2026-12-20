@@ -2,8 +2,9 @@
 H: first step with a UK Biobank-free BP GWAS (GERA), i.e. no exposure-sample overlap.
 """
 import sys
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261216_reviewer_analyses/scripts")
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261215_bp_wmh_mvmr")
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "20261215_bp_wmh_mvmr"))
 from scipy.stats import norm, t as tdist
 from common import *
 from analyse import coefficients, condf, ci

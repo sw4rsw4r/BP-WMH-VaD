@@ -45,7 +45,7 @@
 
 ## 데이터와 재현 방법
 
-1. [Pan-UK Biobank 공식 공개 자료](https://pan.ukbb.broadinstitute.org/downloads/)에서 남녀 통합, 자동 측정, 혈압약 보정, 원척도인 `continuous-MAP-both_sexes-auto_medadj_raw`와 `continuous-PP-both_sexes-auto_medadj_raw`를 받았다. MAP은 (SBP + 2 × DBP) / 3, PP는 SBP − DBP로 구성된 형질이다. [유럽계 열 정의](https://pan.ukbb.broadinstitute.org/docs/per-phenotype-files/index.html)에 따라 형질당 393,858명의 대립유전자 빈도, 효과, 표준오차, −log10(P), 신뢰도 표시를 추출했다. 파일과 인덱스 모두 공식 MD5와 일치했다. [출처와 파일 정보](../../data/GWAS/pan_ukb_20261217/source.json)
+1. [Pan-UK Biobank 공식 공개 자료](https://pan.ukbb.broadinstitute.org/downloads/)에서 남녀 통합, 자동 측정, 혈압약 보정, 원척도인 `continuous-MAP-both_sexes-auto_medadj_raw`와 `continuous-PP-both_sexes-auto_medadj_raw`를 받았다. MAP은 (SBP + 2 × DBP) / 3, PP는 SBP − DBP로 구성된 형질이다. [유럽계 열 정의](https://pan.ukbb.broadinstitute.org/docs/per-phenotype-files/index.html)에 따라 형질당 393,858명의 대립유전자 빈도, 효과, 표준오차, −log10(P), 신뢰도 표시를 추출했다. 파일과 인덱스 모두 공식 MD5와 일치했다. [자료 출처와 내려받을 파일을 확인하는 코드](metadata.py)
 2. 파일별 28,987,534행에서 신뢰도 표시를 통과한 상염색체 단일염기변이 중 MAF ≥ 0.01인 8,409,434개를 확보했다. 두 혈압 중 하나의 P < 5 × 10⁻⁸을 기준으로 선정했다. APOE 주변(GRCh37 19번 염색체 44,909,039–45,912,650) 제외, 혈압 도구 후보 중 MAF > 0.42인 회문형 변이 제외, GRCh38 단일 순방향 좌표 변환과 대립유전자 일치를 적용했다. 기존 WMH 도구 16개는 독립적으로 대조했다. 1000 Genomes 유럽계 503명에 기반해 10 Mb 범위 안의 r² ≥ 0.001인 쌍을 정리했다. 첫 단계는 혈압 연관성 순, 두 번째 단계는 WMH 도구 우선순위로 각각 선별했다. VaD 효과 크기는 도구 선정에 쓰지 않았다.
 3. [WMH GWAS](https://www.ebi.ac.uk/gwas/studies/GCST90472808)는 기존과 동일하다. VaD는 FinnGen R13 F5_VASCDEM(4,254명)과 [UKB ICD-10 F01](https://www.ebi.ac.uk/gwas/rest/api/v2/studies/GCST90473240)(2,074명)을 사용했다. 두 번째 단계 후보 509개 중 R13에서 482개가 일치했고 회문형 변이 1개는 빈도 차이로 제외했다. UKB는 456개 위치에서 자료가 있었고 455개의 대립유전자가 일치했다. [공식 정렬 파일](https://ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90473001-GCST90474000/GCST90473240/harmonised/)의 색인에는 4번 염색체가 없어 해당 후보 29개를 사용할 수 없었다. 두 코호트에서 확인한 공통 변이는 혈압 422개와 WMH 15개다.
 4. 양 단계에서 [이질성을 고려한 Q 최소화](https://doi.org/10.1002/sim.9133)를 적용했다. 첫 단계는 WMH를 MAP과 PP로, 두 번째는 VaD를 MAP과 PP 및 WMH로 모형화했다. 첫 단계 MAP 계수 a와 두 번째 단계 WMH 로그 OR 계수 b의 곱을 지수화했다. 두 단계에서 같은 염색체를 하나씩 제외해 다시 적합했고 기본 분석은 22개 염색체와 자유도 21인 t 분포를 사용했다. 제한 분석은 양 단계 중 적어도 한 곳에 남은 염색체 수를 기준으로 했다. 도구 선택에 따르는 모든 불확실성을 반영하지는 못한다.
@@ -56,7 +56,9 @@
 
 [기본 추정치](results/main.tsv) · [민감도 분석](results/sensitivity.tsv) · [단계별 변이 제한](results/stage_split.tsv) · [약한 도구변수 진단](results/strict_AR.tsv) · [모형별 변이](results/model_variants.tsv) · [분석 행렬](results/matrix.tsv) · [잭나이프 반복](results/jackknife.tsv) · [검산](results/R_check.tsv)
 
-현재 프로젝트의 이 폴더에서 기존 분석 자료와 hg19ToHg38 변환 파일을 그대로 사용한다. 원자료가 이미 있으면 metadata.py와 download.py는 생략할 수 있다. 이전 원고, 분석 결과와 투고용 압축 파일은 건드리지 않았다.
+[저장한 분석 행렬](results/matrix.tsv)로 S13과 S14를 다시 계산할 때는 이 폴더에서 `python fit.py`, `python sensitivity_check.py`, `Rscript --vanilla check.R`만 실행한다. Python에서 pyliftover를 설치해야 한다. 보충표 S14의 공통 변이 비교는 `sensitivity.tsv`의 `common_all` 행이다. 기존 DBP와 SBP를 변환한 별도 탐색 분석은 이 표에 사용하지 않았다.
+
+원자료부터 준비할 때는 아래 순서를 따른다. `metadata.py`가 저장소의 `data/GWAS/pan_ukb_20261217` 폴더와 `source.json`을 생성한다. `fetch_ukb.py`는 10월의 조회 모듈을 불러와 GCST90473240의 tabix 색인이 없으면 내려받는다. 이전에 받은 UKB 자료와 12월 16일의 행별 조회 결과를 재사용한다. 필요한 원자료 경로는 [공통 입력 설정](../20261216_reviewer_analyses/scripts/common.py)에 있다. 1000 Genomes EUR 참조 패널과 사용자 홈의 `.pyliftover/hg19ToHg38.over.chain.gz`를 먼저 준비한다. 원자료와 색인을 갖춘 경우 첫 두 명령은 생략할 수 있다.
 
 ```powershell
 python -B metadata.py
@@ -71,9 +73,7 @@ python -B fetch_ukb.py
 python -B match.py
 python -B fit.py
 python -B sensitivity_check.py
-$env:PATH='D:/Research/CondaEnvs/clusteringIV/Library/bin;'+$env:PATH
-& 'D:/Research/CondaEnvs/clusteringIV/Lib/R/bin/Rscript.exe' --vanilla check.R
+Rscript --vanilla check.R
 python -B verify.py
 python -B plot.py
 ```
-

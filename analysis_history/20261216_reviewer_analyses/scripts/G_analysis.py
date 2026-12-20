@@ -3,12 +3,12 @@
 UK Biobank does not overlap FinnGen, so it is an independent outcome sample,
 but it overlaps the BP and WMH exposure studies (bias toward the confounded
 observational association). Same instruments and estimators as FinnGen.
-Fixed-effect meta-analysis of FinnGen R13 and UK Biobank on the log OR scale.
+Indirect estimates share the BP-to-WMH first step. Report cohorts separately.
 """
 import sys
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261216_reviewer_analyses/scripts")
-sys.path.insert(0, r"G:/projects/dementia/analysis_history/20261215_bp_wmh_mvmr")
-from scipy.stats import norm, chi2
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "20261215_bp_wmh_mvmr"))
 from common import *
 import AB_analysis as ab
 
@@ -24,32 +24,39 @@ def main():
     rows = []
     ab.specificity(rows, [("UKB", "VaD")])
     g = pd.DataFrame(rows)
-    fgr = pd.read_table(RES / "AB_results.tsv")
-    fgr = fgr[(fgr.release == "R13") & (fgr.outcome == "VaD") & fgr.analysis.str.startswith("B_")]
-    both = pd.concat([fgr, g], ignore_index=True)
-
-    def logse(r):
-        if pd.notna(r.get("OR_se")):
-            return np.log(r.OR), r.OR_se
-        return np.log(r.OR), (np.log(r.hi) - np.log(r.lo)) / (2 * 1.96)
-    meta = []
-    for (an, ex), d in both.groupby(["analysis", "exposure"], sort=False):
-        if len(d) != 2:
-            continue
-        est = [logse(r) for _, r in d.iterrows()]
-        b = np.array([e[0] for e in est]); s = np.array([e[1] for e in est])
-        w = s ** -2
-        m = (w * b).sum() / w.sum(); ms = np.sqrt(1 / w.sum())
-        q = (w * (b - m) ** 2).sum()
-        meta.append(dict(analysis=an, exposure=ex, FinnGen_R13=np.exp(b[0]), UKB=np.exp(b[1]),
-                         UKB_lo=np.exp(b[1] - 1.96 * s[1]), UKB_hi=np.exp(b[1] + 1.96 * s[1]),
-                         meta_OR=np.exp(m), meta_lo=np.exp(m - 1.96 * ms), meta_hi=np.exp(m + 1.96 * ms),
-                         meta_p=2 * norm.sf(abs(m / ms)), Q_p=chi2.sf(q, 1)))
-    out = pd.DataFrame(meta)
     g.to_csv(RES / "G_ukb_results.tsv", sep="\t", index=False)
-    out.to_csv(RES / "G_meta.tsv", sep="\t", index=False)
-    pd.set_option("display.width", 250)
-    print(out.round(4).to_string(index=False))
+    fg = pd.read_table(RES / "AB_results.tsv")
+    fg = fg.loc[(fg.release == "R13") & (fg.outcome == "VaD") & fg.analysis.str.startswith("B_")]
+    report = cohort_table(fg, g)
+    report.to_csv(RES / "G_cohort_estimates.tsv", sep="\t", index=False)
+    print(report.round(4).to_string(index=False))
+
+
+def cohort_table(finngen, ukb):
+    """Table S11. Retain the intervals and instrument counts of each fit."""
+    keys = ["analysis", "exposure"]
+    order = [
+        ("B_total", "DBP"), ("B_total", "SBP"), ("B_marginal_WMH", "WMH"),
+        ("B_adjusted_WMH", "WMH | DBP"), ("B_adjusted_WMH", "WMH | SBP"),
+        ("B_adjusted_WMH", "WMH | DBP+SBP"),
+        ("B_indirect_single", "DBP"), ("B_indirect_single", "SBP"),
+        ("B_indirect_joint", "DBP"), ("B_indirect_joint", "SBP"),
+    ]
+    report = pd.DataFrame(order, columns=keys)
+    for cohort, fits in (("R13", finngen), ("UKB", ukb)):
+        if set(zip(fits.analysis, fits.exposure)) != set(order):
+            raise ValueError(f"Unexpected set of estimates for {cohort}")
+        x = fits[keys + ["n", "OR"]].copy()
+        # Only total and marginal IVW fits use the normal-approximation lo/hi.
+        # All other rows preserve the chromosome jackknife t(21) limits.
+        marginal = fits.analysis.isin(["B_total", "B_marginal_WMH"])
+        for bound in ("lo", "hi"):
+            x[bound] = fits[bound].where(marginal, fits["OR_" + bound])
+        if x.isna().any().any() or not x.OR.between(x.lo, x.hi).all():
+            raise ValueError(f"Invalid estimates or intervals for {cohort}")
+        x = x.rename(columns={k: f"{cohort}_{k}" for k in ("n", "OR", "lo", "hi")})
+        report = report.merge(x, on=keys, validate="one_to_one")
+    return report
 
 
 if __name__ == "__main__":
