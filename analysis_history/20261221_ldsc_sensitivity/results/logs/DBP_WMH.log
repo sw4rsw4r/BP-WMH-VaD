@@ -1,0 +1,67 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 1.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call:
+./ldsc.py \
+--ref-ld-chr eur_w_ld_chr/ \
+--out DBP_WMH \
+--two-step 30.0 \
+--rg DBP.sumstats,WMH.sumstats \
+--w-ld-chr eur_w_ld_chr/
+
+Beginning analysis at Mon Dec 21 10:19:15 2026
+Reading summary statistics from DBP.sumstats ...
+Read summary statistics for 1045081 SNPs.
+Reading reference panel LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read reference panel LD Scores for 1290028 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read regression weight LD Scores for 1290028 SNPs.
+After merging with reference panel LD, 1045081 SNPs remain.
+After merging with regression SNP LD, 1045081 SNPs remain.
+Using two-step estimator with cutoff at 30.0.
+Computing rg for phenotype 2/2
+Reading summary statistics from WMH.sumstats ...
+Read summary statistics for 1045081 SNPs.
+After merging with summary statistics, 1045081 SNPs remain.
+1045081 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Observed scale h2: 0.1291 (0.0054)
+Lambda GC: 2.1305
+Mean Chi^2: 3.3113
+Intercept: 1.2038 (0.0279)
+Ratio: 0.0882 (0.0121)
+
+Heritability of phenotype 2/2
+-----------------------------
+Total Observed scale h2: 0.2514 (0.0256)
+Lambda GC: 1.1653
+Mean Chi^2: 1.2226
+Intercept: 1.0238 (0.0106)
+Ratio: 0.1072 (0.0476)
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: 0.0245 (0.0056)
+Mean z1*z2: 0.1238
+Intercept: 0.031 (0.0093)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: 0.1358 (0.0295)
+Z-score: 4.6037
+P: 4.1503e-06
+
+
+Summary of Genetic Correlation Results
+p1            p2      rg      se       z           p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
+DBP.sumstats  WMH.sumstats  0.1358  0.0295  4.6037  4.1503e-06  0.2514     0.0256  1.0238     0.0106     0.031       0.0093
+
+Analysis finished at Mon Dec 21 10:19:23 2026
+Total time elapsed: 8.21s

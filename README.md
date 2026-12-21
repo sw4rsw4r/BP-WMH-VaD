@@ -19,6 +19,7 @@ The manuscript *White matter hyperintensities may partly mediate the association
 | `20261105_indirect_dependence_bound` | Bound on the product interval under correlated errors between steps | Earlier check, not reported |
 | `20261216_reviewer_analyses` | Genetic liability to stroke (GIGASTROKE), other FinnGen outcomes, pleiotropy-robust multivariable estimators (MendelianRandomization 0.10.0), cohort-specific FinnGen R13 and UK Biobank estimates, a second WMH analysis and a first step from GERA | Table 2, Tables S8–S12 |
 | `20261217_panukb_map_pp` | Post hoc analysis using the Pan-UK Biobank MAP and PP GWAS | Table 2, Tables S13–S14 |
+| [20261221_ldsc_sensitivity](analysis_history/20261221_ldsc_sensitivity) | Cross-trait LD score regression and sensitivity of the full DBP and SBP indirect estimates in FinnGen R13 and R12 to estimated error correlations | Table S15 |
 | `20261217_map_pp_contrasts` | Reparameterization of existing DBP and SBP coefficients | Additional analysis outside the submitted tables |
 
 `scripts/plot_hr_figures.py` redraws Figures 1–2 and the graphical abstract in `figures/` from the saved estimates (`python scripts/plot_hr_figures.py`).
@@ -37,6 +38,7 @@ The two outcome samples are distinct, but the BP-to-WMH coefficients are shared.
 | S11 · outcome samples | [Cohort estimates](analysis_history/20261216_reviewer_analyses/results/G_cohort_estimates.tsv) with variant counts and 95% intervals for each cohort |
 | S13 · joint MAP and PP | [Full models](analysis_history/20261217_panukb_map_pp/results/main.tsv) and [instrument selection](analysis_history/20261217_panukb_map_pp/results/model_variants.tsv) |
 | S14 · sensitivity of MAP | [Model and variant changes](analysis_history/20261217_panukb_map_pp/results/sensitivity.tsv), including `common_all` for the MAP versus PP test, [step-specific restrictions](analysis_history/20261217_panukb_map_pp/results/stage_split.tsv) and [projected Anderson–Rubin tests](analysis_history/20261217_panukb_map_pp/results/strict_AR.tsv) |
+| S15 · GWAS estimation errors | [LDSC intercepts and correlations](analysis_history/20261221_ldsc_sensitivity/results/intercepts.tsv), [original and refitted indirect ORs](analysis_history/20261221_ldsc_sensitivity/results/indirect.tsv) and [independent R checks](analysis_history/20261221_ldsc_sensitivity/results/R_check.tsv). The primary estimates are unchanged. |
 
 Run these commands from the repository root using the deposited inputs. The Python scripts for Tables S4 and S11 use harmonized inputs and require no raw genome-wide summary files. The R fit of the robust estimators in S4C requires MendelianRandomization.
 
@@ -46,6 +48,7 @@ Rscript --vanilla analysis_history/20261215_bp_wmh_mvmr/table_s4c.R
 python analysis_history/20261216_reviewer_analyses/scripts/G_analysis.py
 (cd analysis_history/20261217_panukb_map_pp && python fit.py && python sensitivity_check.py && Rscript --vanilla check.R)
 python analysis_history/20261216_reviewer_analyses/scripts/E_primary.py
+(cd analysis_history/20261221_ldsc_sensitivity && python run_ldsc.py && python refit.py && Rscript --vanilla check.R)
 python scripts/check_revision.py
 ```
 

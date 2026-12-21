@@ -1,0 +1,67 @@
+*********************************************************************
+* LD Score Regression (LDSC)
+* Version 1.0.1
+* (C) 2014-2019 Brendan Bulik-Sullivan and Hilary Finucane
+* Broad Institute of MIT and Harvard / MIT Department of Mathematics
+* GNU General Public License v3
+*********************************************************************
+Call:
+./ldsc.py \
+--ref-ld-chr eur_w_ld_chr/ \
+--out SBP_R12 \
+--two-step 30.0 \
+--rg SBP.sumstats,R12.sumstats \
+--w-ld-chr eur_w_ld_chr/
+
+Beginning analysis at Mon Dec 21 10:19:44 2026
+Reading summary statistics from SBP.sumstats ...
+Read summary statistics for 1045081 SNPs.
+Reading reference panel LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read reference panel LD Scores for 1290028 SNPs.
+Removing partitioned LD Scores with zero variance.
+Reading regression weight LD Score from eur_w_ld_chr/[1-22] ... (ldscore_fromlist)
+Read regression weight LD Scores for 1290028 SNPs.
+After merging with reference panel LD, 1045081 SNPs remain.
+After merging with regression SNP LD, 1045081 SNPs remain.
+Using two-step estimator with cutoff at 30.0.
+Computing rg for phenotype 2/2
+Reading summary statistics from R12.sumstats ...
+Read summary statistics for 1006185 SNPs.
+After merging with summary statistics, 1006185 SNPs remain.
+1006185 SNPs with valid alleles.
+
+Heritability of phenotype 1
+---------------------------
+Total Observed scale h2: 0.1327 (0.005)
+Lambda GC: 2.2082
+Mean Chi^2: 3.329
+Intercept: 1.2031 (0.0265)
+Ratio: 0.0872 (0.0114)
+
+Heritability of phenotype 2/2
+-----------------------------
+Total Observed scale h2: 0.0031 (0.0013)
+Lambda GC: 1.0868
+Mean Chi^2: 1.076
+Intercept: 1.0441 (0.011)
+Ratio: 0.5797 (0.1441)
+
+Genetic Covariance
+------------------
+Total Observed scale gencov: 0.0022 (0.0012)
+Mean z1*z2: 0.0407
+Intercept: 0.011 (0.008)
+
+Genetic Correlation
+-------------------
+Genetic Correlation: 0.1076 (0.066)
+Z-score: 1.631
+P: 0.1029
+
+
+Summary of Genetic Correlation Results
+p1            p2      rg     se      z       p  h2_obs  h2_obs_se  h2_int  h2_int_se  gcov_int  gcov_int_se
+SBP.sumstats  R12.sumstats  0.1076  0.066  1.631  0.1029  0.0031     0.0013  1.0441      0.011     0.011        0.008
+
+Analysis finished at Mon Dec 21 10:19:52 2026
+Total time elapsed: 7.72s
