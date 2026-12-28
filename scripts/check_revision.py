@@ -28,11 +28,11 @@ def verify():
     s4 = read(CORE / "s4b_mediator_checks.tsv")
     loo = read(CORE / "s4c_leave_one_out.tsv")
     if len(s4) != 16 or len({r["omitted"] for r in loo}) != 10 or len(loo) != 10:
-        raise ValueError("Unexpected number of S4 estimates")
+        raise ValueError("Unexpected number of eTable 4 estimates")
     equal(sum(float(r["lo"]) <= 1 <= float(r["hi"]) for r in loo), 5)
     for r in read(CORE / "s4c_robust.tsv"):
         if not float(r["lo"]) <= float(r["OR"]) <= float(r["hi"]):
-            raise ValueError("Invalid S4C interval")
+            raise ValueError("Invalid eTable 4C interval")
     fits = read(REVIEW / "C_robust_mvmr.tsv")
     instruments = read(CORE / "matrices.tsv")
     for r in fits:
@@ -40,7 +40,7 @@ def verify():
         equal(n, r["n"])
     tab = read(REVIEW / "G_cohort_estimates.tsv")
     if len(tab) != 10 or len({(r["analysis"], r["exposure"]) for r in tab}) != 10:
-        raise ValueError("Expected ten distinct S11 outcomes or contrasts")
+        raise ValueError("Expected ten distinct eTable 12 outcomes or contrasts")
     for cohort, path in (("R13", "AB_results.tsv"), ("UKB", "G_ukb_results.tsv")):
         fits = read(REVIEW / path)
         for r in tab:
@@ -66,7 +66,7 @@ def verify():
         equal(round(float(common["MAP_vs_PP_p"]), 3), 0.074 if cohort == "R13" else 0.061)
         print(f"{cohort}: DBP indirect OR {float(one(tab, analysis='B_indirect_single', exposure='DBP')[cohort+'_OR']):.3f}, "
               f"MAP indirect OR {float(main['indirect_MAP']):.3f}")
-    print("Cross-checks passed for S4, S10, S11 and the Pan-UK Biobank results in Table 2, S13 and S14.")
+    print("Cross-checks passed for eTables 4, 11 and 12 and the Pan-UK Biobank results in Table 2 and eTables 14 and 15.")
 
 
 if __name__ == "__main__":

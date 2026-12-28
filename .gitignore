@@ -21,3 +21,4 @@ Japanese_BP_WMH_GWMR/logs/
 Japanese_BP_WMH_GWMR/analysis_history/*/processed/
 Japanese_BP_WMH_GWMR/analysis_history/*/clumping/
 Japanese_BP_WMH_GWMR/analysis_history/*/logs/
+figures/*.tif

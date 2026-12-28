@@ -1,4 +1,4 @@
-"""Table S4B and the leave-one-out check in S4C, from public summary inputs.
+"""eTable 4B and the leave-one-out check in eTable 4C, from public summary inputs.
 
 Usage: python analysis_history/20261215_bp_wmh_mvmr/table_s4.py
 The first step stays fixed. Exclusion applies only to WMH instruments.
@@ -64,7 +64,7 @@ def main():
             b, sb = ivw(keep)
             estimates.append(estimate(case, release, "WMH->VaD", len(keep), b, sb))
             for trait, (a, sa) in first.items():
-                # Delta method with zero covariance, as in Table S3.
+                # Delta method with zero covariance, as in eTable 3.
                 estimates.append(estimate(case, release, trait + " product", len(keep),
                                           a * b, hypot(a * sb, b * sa)))
             if release == "R13" and case == "bp_screen10":
@@ -76,7 +76,7 @@ def main():
     write("s4c_leave_one_out.tsv", leave_one_out)
     odds = [r["estimate"] for r in leave_one_out]
     count = sum(r["lo"] <= 1 <= r["hi"] for r in leave_one_out)
-    print(f"S4B: {len(estimates)} estimates. S4C: {min(odds):.3f} to {max(odds):.3f}, "
+    print(f"eTable 4B: {len(estimates)} estimates. eTable 4C: {min(odds):.3f} to {max(odds):.3f}, "
           f"{count} of {len(odds)} intervals include 1.")
 
 

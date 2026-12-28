@@ -1,0 +1,482 @@
+quantity	outcome	computed_estimate	lower	upper	printed_value	match	note
+eTable 1A|DBP|APOE|coefficient	WMH	0.17559	0.11493	0.23624	0.176 (0.115–0.236)	yes	n=454
+eTable 1A|DBP|APOE|variants	WMH	454			454	yes	
+eTable 1A|SBP|APOE|coefficient	WMH	0.091269	0.058327	0.12421	0.091 (0.058–0.124)	yes	n=449
+eTable 1A|SBP|APOE|variants	WMH	449			449	yes	
+eTable 1A|PP|APOE|coefficient	WMH	0.048382	-0.0037345	0.1005	0.048 (−0.004 to 0.100)	yes	n=403
+eTable 1A|PP|APOE|variants	WMH	403			403	yes	
+eTable 3A|DBP|OR	R12	1.3636	1.171	1.5879	1.364 (1.171–1.588)	yes	n=446
+eTable 3A|DBP|variants	R12	446			446	yes	
+eTable 3A|DBP|Q	R12	488			488.00	yes	
+eTable 3A|DBP|P for Q	R12	0.077879			0.078	yes	
+eTable 3A|SBP|OR	R12	1.1168	1.0214	1.2211	1.117 (1.021–1.221)	yes	n=441
+eTable 3A|SBP|variants	R12	441			441	yes	
+eTable 3A|SBP|Q	R12	470.41			470.41	yes	
+eTable 3A|SBP|P for Q	R12	0.15273			0.153	yes	
+eTable 3A|PP|OR	R12	1.0054	0.86749	1.1652	1.005 (0.867–1.165)	yes	n=397
+eTable 3A|PP|variants	R12	397			397	yes	
+eTable 3A|PP|Q	R12	468.5			468.50	yes	
+eTable 3A|PP|P for Q	R12	0.0070028			0.0070	yes	
+eTable 3A|WMH|OR	R12	1.7411	1.2727	2.3819	1.741 (1.273–2.382)	yes	n=16
+eTable 3A|WMH|variants	R12	16			16	yes	
+eTable 3A|WMH|Q	R12	24.196			24.20	yes	
+eTable 3A|WMH|P for Q	R12	0.061842			0.062	yes	
+eTable 3A|DBP|OR	R13	1.358	1.1802	1.5626	1.358 (1.180–1.563)	yes	n=446
+eTable 3A|DBP|variants	R13	446			446	yes	
+eTable 3A|DBP|Q	R13	487.45			487.45	yes	
+eTable 3A|DBP|P for Q	R13	0.080426			0.080	yes	
+eTable 3A|SBP|OR	R13	1.1021	1.0143	1.1974	1.102 (1.014–1.197)	yes	n=441
+eTable 3A|SBP|variants	R13	441			441	yes	
+eTable 3A|SBP|Q	R13	477.94			477.94	yes	
+eTable 3A|SBP|P for Q	R13	0.10274			0.103	yes	
+eTable 3A|PP|OR	R13	1.0054	0.87619	1.1536	1.005 (0.876–1.154)	yes	n=397
+eTable 3A|PP|variants	R13	397			397	yes	
+eTable 3A|PP|Q	R13	478.68			478.68	yes	
+eTable 3A|PP|P for Q	R13	0.0027309			0.0027	yes	
+eTable 3A|WMH|OR	R13	1.7911	1.2725	2.521	1.791 (1.273–2.521)	yes	n=16
+eTable 3A|WMH|variants	R13	16			16	yes	
+eTable 3A|WMH|Q	R13	33.772			33.77	yes	
+eTable 3A|WMH|P for Q	R13	0.003665			0.0037	yes	
+eTable 3B|DBP|indirect	R12	1.1023	1.0334	1.1757	1.102 (1.033–1.176)	yes	delta, zero covariance; first-step n=454
+eTable 3B|SBP|indirect	R12	1.0519	1.0168	1.0882	1.052 (1.017–1.088)	yes	delta, zero covariance; first-step n=449
+eTable 3B|PP|indirect	R12	1.0272	0.99421	1.0613	1.027 (0.994–1.061)	yes	delta, zero covariance; first-step n=403
+eTable 3B|DBP|indirect	R13	1.1078	1.0332	1.1877	1.108 (1.033–1.188)	yes	delta, zero covariance; first-step n=454
+eTable 3B|SBP|indirect	R13	1.0546	1.0167	1.094	1.055 (1.017–1.094)	yes	delta, zero covariance; first-step n=449
+eTable 3B|PP|indirect	R13	1.0286	0.99363	1.0648	1.029 (0.994–1.065)	yes	delta, zero covariance; first-step n=403
+eTable 4A|DBP total	R12	1.3843	1.1803	1.6234	1.384 (1.180–1.623)	yes	n=402
+eTable 4A|DBP total	R13	1.3524	1.1681	1.5658	1.352 (1.168–1.566)	yes	n=402
+eTable 4A|SBP total	R12	1.1064	1.0062	1.2167	1.106 (1.006–1.217)	yes	n=402
+eTable 4A|SBP total	R13	1.088	0.9964	1.188	1.088 (0.996–1.188)	yes	n=402
+eTable 4A|PP total	R12	0.96449	0.82374	1.1293	0.964 (0.824–1.129)	yes	n=348
+eTable 4A|PP total	R13	0.96082	0.83038	1.1118	0.961 (0.830–1.112)	yes	n=348
+eTable 4A|WMH marginal	R12	1.7671	1.285	2.4302	1.767 (1.285–2.430)	yes	n=14
+eTable 4A|WMH marginal	R13	1.8646	1.3471	2.5811	1.865 (1.347–2.581)	yes	n=14
+eTable 4A|DBP indirect	R12	1.1029	1.0325	1.178	1.103 (1.033–1.178)	yes	delta, zero covariance; first-step n=408
+eTable 4A|DBP indirect	R13	1.1131	1.0391	1.1924	1.113 (1.039–1.192)	yes	delta, zero covariance; first-step n=408
+eTable 4A|SBP indirect	R12	1.0514	1.016	1.0879	1.051 (1.016–1.088)	yes	delta, zero covariance; first-step n=409
+eTable 4A|SBP indirect	R13	1.0563	1.0193	1.0948	1.056 (1.019–1.095)	yes	delta, zero covariance; first-step n=409
+eTable 4A|PP indirect	R12	1.0229	0.98841	1.0585	1.023 (0.988–1.059)	yes	delta, zero covariance; first-step n=354
+eTable 4A|PP indirect	R13	1.025	0.98765	1.0638	1.025 (0.988–1.064)	yes	delta, zero covariance; first-step n=354
+eTable 4B|10|WMH -> VaD	R12	1.4501	0.97045	2.1669	1.450 (0.970–2.167)	yes	n=10
+eTable 4B|10|WMH -> VaD	R13	1.5337	1.0121	2.3242	1.534 (1.012–2.324)	yes	n=10
+eTable 4B|10|DBP indirect	R12	1.0674	0.99126	1.1495	1.067 (0.991–1.149)	yes	delta, zero covariance; first-step n=454
+eTable 4B|10|DBP indirect	R13	1.078	0.99764	1.1648	1.078 (0.998–1.165)	yes	delta, zero covariance; first-step n=454
+eTable 4B|10|SBP indirect	R12	1.0345	0.99528	1.0753	1.035 (0.995–1.075)	yes	delta, zero covariance; first-step n=449
+eTable 4B|10|SBP indirect	R13	1.0398	0.99856	1.0828	1.040 (0.999–1.083)	yes	delta, zero covariance; first-step n=449
+eTable 4B|10|PP indirect	R12	1.0181	0.99059	1.0465	1.018 (0.991–1.046)	yes	delta, zero covariance; first-step n=403
+eTable 4B|10|PP indirect	R13	1.0209	0.99071	1.052	1.021 (0.991–1.052)	yes	delta, zero covariance; first-step n=403
+eTable 5A|Full set|count		408			408	yes	WMH variants=15
+eTable 5A|Full set|WMH variants		15			15	yes	
+eTable 5A|Full set|WMH F		4.209			4.21	yes	delta by unweighted least squares
+eTable 5A|Full set|WMH OR	R12	1.6768	1.1615	2.4208	1.677 (1.161–2.421)	yes	Qhet tau2=4.67e-05
+eTable 5A|Full set|WMH OR	R13	1.6985	1.1772	2.4508	1.699 (1.177–2.451)	yes	Qhet tau2=7.35e-05
+eTable 5A|Full set|indirect OR	R12	1.095	1.0273	1.1672	1.095 (1.027–1.167)	yes	first-step IVW n=454
+eTable 5A|Full set|indirect OR	R13	1.0975	1.0275	1.1722	1.097 (1.028–1.172)	yes	first-step IVW n=454
+eTable 5A|Top 200|count		215			215	yes	WMH variants=15
+eTable 5A|Top 200|WMH variants		15			15	yes	
+eTable 5A|Top 200|WMH F		6.263			6.26	yes	delta by unweighted least squares
+eTable 5A|Top 200|WMH OR	R12	1.5419	1.0683	2.2255	1.542 (1.068–2.225)	yes	Qhet tau2=9.11e-05
+eTable 5A|Top 200|WMH OR	R13	1.6219	1.0848	2.425	1.622 (1.085–2.425)	yes	Qhet tau2=0.000175
+eTable 5A|Top 200|indirect OR	R12	1.079	1.0118	1.1506	1.079 (1.012–1.151)	yes	first-step IVW n=454
+eTable 5A|Top 200|indirect OR	R13	1.0886	1.0115	1.1717	1.089 (1.011–1.172)	yes	first-step IVW n=454
+eTable 5A|Top 100|count		115			115	yes	WMH variants=15
+eTable 5A|Top 100|WMH variants		15			15	yes	
+eTable 5A|Top 100|WMH F		10.228			10.23	yes	delta by unweighted least squares
+eTable 5A|Top 100|WMH OR	R12	1.5724	1.0427	2.3711	1.572 (1.043–2.371)	yes	Qhet tau2=0.000158
+eTable 5A|Top 100|WMH OR	R13	1.6654	1.0503	2.6407	1.665 (1.050–2.641)	yes	Qhet tau2=0.000288
+eTable 5A|Top 100|indirect OR	R12	1.0827	1.0052	1.1662	1.083 (1.005–1.166)	yes	first-step IVW n=454
+eTable 5A|Top 100|indirect OR	R13	1.0937	1.0047	1.1906	1.094 (1.005–1.191)	yes	first-step IVW n=454
+eTable 5A|Top 50|count		65			65	yes	WMH variants=15
+eTable 5A|Top 50|WMH variants		15			15	yes	
+eTable 5A|Top 50|WMH F		16.259			16.26	yes	delta by unweighted least squares
+eTable 5A|Top 50|WMH OR	R12	1.7778	1.2738	2.4812	1.778 (1.274–2.481)	yes	Qhet tau2=0.000143
+eTable 5A|Top 50|WMH OR	R13	1.8791	1.2668	2.7874	1.879 (1.267–2.787)	yes	Qhet tau2=0.000309
+eTable 5A|Top 50|indirect OR	R12	1.1063	1.0371	1.1802	1.106 (1.037–1.180)	yes	first-step IVW n=454
+eTable 5A|Top 50|indirect OR	R13	1.1171	1.0346	1.2062	1.117 (1.035–1.206)	yes	first-step IVW n=454
+eTable 5A|Top 25|count		40			40	yes	WMH variants=15
+eTable 5A|Top 25|WMH variants		15			15	yes	
+eTable 5A|Top 25|WMH F		24.981			24.98	yes	delta by unweighted least squares
+eTable 5A|Top 25|WMH OR	R12	1.8556	1.3228	2.603	1.856 (1.323–2.603)	yes	Qhet tau2=0.000161
+eTable 5A|Top 25|WMH OR	R13	1.9535	1.3199	2.8912	1.953 (1.320–2.891)	yes	Qhet tau2=0.000415
+eTable 5A|Top 25|indirect OR	R12	1.1147	1.0445	1.1895	1.115 (1.045–1.190)	yes	first-step IVW n=454
+eTable 5A|Top 25|indirect OR	R13	1.1248	1.0425	1.2135	1.125 (1.043–1.214)	yes	first-step IVW n=454
+eTable 5A|Nonpalindromic|count		368			368	yes	WMH variants=13
+eTable 5A|Nonpalindromic|WMH variants		13			13	yes	
+eTable 5A|Nonpalindromic|WMH F		4.1619			4.16	yes	delta by unweighted least squares
+eTable 5A|Nonpalindromic|WMH OR	R12	1.6587	1.1137	2.4703	1.659 (1.114–2.470)	yes	Qhet tau2=1.41e-05
+eTable 5A|Nonpalindromic|WMH OR	R13	1.7126	1.1972	2.4497	1.713 (1.197–2.450)	yes	Qhet tau2=3.26e-05
+eTable 5A|Nonpalindromic|indirect OR	R12	1.0909	1.0251	1.161	1.091 (1.025–1.161)	yes	first-step IVW n=408
+eTable 5A|Nonpalindromic|indirect OR	R13	1.0969	1.0361	1.1614	1.097 (1.036–1.161)	yes	first-step IVW n=408
+eTable 5A|No 17q21.31|count		407			407	yes	WMH variants=14
+eTable 5A|No 17q21.31|WMH variants		14			14	yes	
+eTable 5A|No 17q21.31|WMH F		4.0437			4.04	yes	delta by unweighted least squares
+eTable 5A|No 17q21.31|WMH OR	R12	1.6201	1.1466	2.289	1.620 (1.147–2.289)	yes	Qhet tau2=4.57e-05
+eTable 5A|No 17q21.31|WMH OR	R13	1.6181	1.1536	2.2695	1.618 (1.154–2.269)	yes	Qhet tau2=6.91e-05
+eTable 5A|No 17q21.31|indirect OR	R12	1.0961	1.0216	1.1761	1.096 (1.022–1.176)	yes	first-step IVW n=450
+eTable 5A|No 17q21.31|indirect OR	R13	1.0958	1.0218	1.1753	1.096 (1.022–1.175)	yes	first-step IVW n=450
+eTable 5A|Six regions|count		397			397	yes	WMH variants=8
+eTable 5A|Six regions|WMH variants		8			8	yes	
+eTable 5A|Six regions|WMH F		3.1168			3.12	yes	delta by unweighted least squares
+eTable 5A|Six regions|WMH OR	R12	1.5166	1.0401	2.2113	1.517 (1.040–2.211)	yes	Qhet tau2=2.82e-05
+eTable 5A|Six regions|WMH OR	R13	1.5228	1.0614	2.1848	1.523 (1.061–2.185)	yes	Qhet tau2=4.64e-05
+eTable 5A|Six regions|indirect OR	R12	1.0858	1.0059	1.1721	1.086 (1.006–1.172)	yes	first-step IVW n=430
+eTable 5A|Six regions|indirect OR	R13	1.0867	1.0095	1.1698	1.087 (1.010–1.170)	yes	first-step IVW n=430
+eTable 5B|Full set|count		410			410	yes	WMH variants=15
+eTable 5B|Full set|WMH variants		15			15	yes	
+eTable 5B|Full set|WMH F		3.9328			3.93	yes	delta by unweighted least squares
+eTable 5B|Full set|WMH OR	R12	1.7264	1.2702	2.3464	1.726 (1.270–2.346)	yes	Qhet tau2=5.92e-05
+eTable 5B|Full set|WMH OR	R13	1.8084	1.3541	2.4153	1.808 (1.354–2.415)	yes	Qhet tau2=6.48e-05
+eTable 5B|Full set|indirect OR	R12	1.0511	1.0163	1.0871	1.051 (1.016–1.087)	yes	first-step IVW n=449
+eTable 5B|Full set|indirect OR	R13	1.0556	1.0193	1.0931	1.056 (1.019–1.093)	yes	first-step IVW n=449
+eTable 5B|Top 200|count		215			215	yes	WMH variants=15
+eTable 5B|Top 200|WMH variants		15			15	yes	
+eTable 5B|Top 200|WMH F		6.2828			6.28	yes	delta by unweighted least squares
+eTable 5B|Top 200|WMH OR	R12	1.677	1.1668	2.4104	1.677 (1.167–2.410)	yes	Qhet tau2=2.87e-05
+eTable 5B|Top 200|WMH OR	R13	1.7756	1.232	2.559	1.776 (1.232–2.559)	yes	Qhet tau2=8.04e-05
+eTable 5B|Top 200|indirect OR	R12	1.0483	1.0122	1.0858	1.048 (1.012–1.086)	yes	first-step IVW n=449
+eTable 5B|Top 200|indirect OR	R13	1.0538	1.0146	1.0945	1.054 (1.015–1.095)	yes	first-step IVW n=449
+eTable 5B|Top 100|count		115			115	yes	WMH variants=15
+eTable 5B|Top 100|WMH variants		15			15	yes	
+eTable 5B|Top 100|WMH F		10.143			10.14	yes	delta by unweighted least squares
+eTable 5B|Top 100|WMH OR	R12	1.7081	1.1479	2.5417	1.708 (1.148–2.542)	yes	Qhet tau2=0.000155
+eTable 5B|Top 100|WMH OR	R13	1.7964	1.1759	2.7441	1.796 (1.176–2.744)	yes	Qhet tau2=0.000193
+eTable 5B|Top 100|indirect OR	R12	1.0501	1.0098	1.0919	1.050 (1.010–1.092)	yes	first-step IVW n=449
+eTable 5B|Top 100|indirect OR	R13	1.0549	1.0102	1.1016	1.055 (1.010–1.102)	yes	first-step IVW n=449
+eTable 5B|Top 50|count		65			65	yes	WMH variants=15
+eTable 5B|Top 50|WMH variants		15			15	yes	
+eTable 5B|Top 50|WMH F		16.289			16.29	yes	delta by unweighted least squares
+eTable 5B|Top 50|WMH OR	R12	1.7901	1.2387	2.5867	1.790 (1.239–2.587)	yes	Qhet tau2=6.89e-05
+eTable 5B|Top 50|WMH OR	R13	1.8495	1.2089	2.8296	1.850 (1.209–2.830)	yes	Qhet tau2=0.000241
+eTable 5B|Top 50|indirect OR	R12	1.0546	1.0157	1.095	1.055 (1.016–1.095)	yes	first-step IVW n=449
+eTable 5B|Top 50|indirect OR	R13	1.0577	1.0122	1.1053	1.058 (1.012–1.105)	yes	first-step IVW n=449
+eTable 5B|Top 25|count		40			40	yes	WMH variants=15
+eTable 5B|Top 25|WMH variants		15			15	yes	
+eTable 5B|Top 25|WMH F		25.611			25.61	yes	delta by unweighted least squares
+eTable 5B|Top 25|WMH OR	R12	1.7607	1.1875	2.6105	1.761 (1.187–2.610)	yes	Qhet tau2=8.74e-05
+eTable 5B|Top 25|WMH OR	R13	1.8609	1.2078	2.867	1.861 (1.208–2.867)	yes	Qhet tau2=0.000278
+eTable 5B|Top 25|indirect OR	R12	1.053	1.0123	1.0953	1.053 (1.012–1.095)	yes	first-step IVW n=449
+eTable 5B|Top 25|indirect OR	R13	1.0583	1.0119	1.1068	1.058 (1.012–1.107)	yes	first-step IVW n=449
+eTable 5B|Nonpalindromic|count		377			377	yes	WMH variants=13
+eTable 5B|Nonpalindromic|WMH variants		13			13	yes	
+eTable 5B|Nonpalindromic|WMH F		3.7603			3.76	yes	delta by unweighted least squares
+eTable 5B|Nonpalindromic|WMH OR	R12	1.7469	1.2685	2.4057	1.747 (1.269–2.406)	yes	Qhet tau2=5.47e-05
+eTable 5B|Nonpalindromic|WMH OR	R13	1.811	1.4068	2.3312	1.811 (1.407–2.331)	yes	Qhet tau2=4.89e-05
+eTable 5B|Nonpalindromic|indirect OR	R12	1.0503	1.0154	1.0864	1.050 (1.015–1.086)	yes	first-step IVW n=409
+eTable 5B|Nonpalindromic|indirect OR	R13	1.0536	1.0226	1.0856	1.054 (1.023–1.086)	yes	first-step IVW n=409
+eTable 5B|No 17q21.31|count		409			409	yes	WMH variants=14
+eTable 5B|No 17q21.31|WMH variants		14			14	yes	
+eTable 5B|No 17q21.31|WMH F		3.7633			3.76	yes	delta by unweighted least squares
+eTable 5B|No 17q21.31|WMH OR	R12	1.6656	1.2263	2.2623	1.666 (1.226–2.262)	yes	Qhet tau2=5.87e-05
+eTable 5B|No 17q21.31|WMH OR	R13	1.7206	1.2884	2.2978	1.721 (1.288–2.298)	yes	Qhet tau2=6.17e-05
+eTable 5B|No 17q21.31|indirect OR	R12	1.0502	1.0138	1.0878	1.050 (1.014–1.088)	yes	first-step IVW n=447
+eTable 5B|No 17q21.31|indirect OR	R13	1.0534	1.0164	1.0918	1.053 (1.016–1.092)	yes	first-step IVW n=447
+eTable 5B|Six regions|count		397			397	yes	WMH variants=8
+eTable 5B|Six regions|WMH variants		8			8	yes	
+eTable 5B|Six regions|WMH F		2.8299			2.83	yes	delta by unweighted least squares
+eTable 5B|Six regions|WMH OR	R12	1.5467	1.0932	2.1883	1.547 (1.093–2.188)	yes	Qhet tau2=5.16e-05
+eTable 5B|Six regions|WMH OR	R13	1.6485	1.1906	2.2826	1.649 (1.191–2.283)	yes	Qhet tau2=4.84e-05
+eTable 5B|Six regions|indirect OR	R12	1.0465	1.0042	1.0906	1.047 (1.004–1.091)	yes	first-step IVW n=425
+eTable 5B|Six regions|indirect OR	R13	1.0535	1.0112	1.0976	1.054 (1.011–1.098)	yes	first-step IVW n=425
+eTable 5C|Full set|count		473			473	yes	WMH variants=15
+eTable 5C|Full set|WMH variants		15			15	yes	
+eTable 5C|Full set|WMH F		3.7448			3.74	yes	delta by unweighted least squares
+eTable 5C|Full set|WMH OR	R12	1.773	1.2942	2.429	1.773 (1.294–2.429)	yes	Qhet tau2=3.55e-05
+eTable 5C|Full set|WMH OR	R13	1.7572	1.3089	2.3591	1.757 (1.309–2.359)	yes	Qhet tau2=3.35e-05
+eTable 5C|Full set|DBP F		14.657			14.66	yes	delta by unweighted least squares
+eTable 5C|Full set|SBP F		15.625			15.63	yes	delta by unweighted least squares
+eTable 5C|Top 200|count		215			215	yes	WMH variants=15
+eTable 5C|Top 200|WMH variants		15			15	yes	
+eTable 5C|Top 200|WMH F		6.1749			6.17	yes	delta by unweighted least squares
+eTable 5C|Top 200|WMH OR	R12	1.6643	1.1121	2.4907	1.664 (1.112–2.491)	yes	Qhet tau2=0
+eTable 5C|Top 200|WMH OR	R13	1.73	1.1398	2.6258	1.730 (1.140–2.626)	yes	Qhet tau2=8.06e-05
+eTable 5C|Top 200|DBP F		20.755			20.76	yes	delta by unweighted least squares
+eTable 5C|Top 200|SBP F		21.392			21.39	yes	delta by unweighted least squares
+eTable 5C|Top 100|count		115			115	yes	WMH variants=15
+eTable 5C|Top 100|WMH variants		15			15	yes	
+eTable 5C|Top 100|WMH F		10.149			10.15	yes	delta by unweighted least squares
+eTable 5C|Top 100|WMH OR	R12	1.7194	1.1464	2.5789	1.719 (1.146–2.579)	yes	Qhet tau2=0.000227
+eTable 5C|Top 100|WMH OR	R13	1.7816	1.1317	2.8047	1.782 (1.132–2.805)	yes	Qhet tau2=0.000316
+eTable 5C|Top 100|DBP F		29.367			29.37	yes	delta by unweighted least squares
+eTable 5C|Top 100|SBP F		29.826			29.83	yes	delta by unweighted least squares
+eTable 5C|Top 50|count		65			65	yes	WMH variants=15
+eTable 5C|Top 50|WMH variants		15			15	yes	
+eTable 5C|Top 50|WMH F		16.269			16.27	yes	delta by unweighted least squares
+eTable 5C|Top 50|WMH OR	R12	1.7913	1.2358	2.5967	1.791 (1.236–2.597)	yes	Qhet tau2=2.83e-05
+eTable 5C|Top 50|WMH OR	R13	1.8472	1.2034	2.8356	1.847 (1.203–2.836)	yes	Qhet tau2=0.000253
+eTable 5C|Top 50|DBP F		25.723			25.72	yes	delta by unweighted least squares
+eTable 5C|Top 50|SBP F		26.406			26.41	yes	delta by unweighted least squares
+eTable 5C|Top 25|count		40			40	yes	WMH variants=15
+eTable 5C|Top 25|WMH variants		15			15	yes	
+eTable 5C|Top 25|WMH F		23.841			23.84	yes	delta by unweighted least squares
+eTable 5C|Top 25|WMH OR	R12	1.7992	1.2663	2.5564	1.799 (1.266–2.556)	yes	Qhet tau2=0.000212
+eTable 5C|Top 25|WMH OR	R13	1.8698	1.2563	2.7831	1.870 (1.256–2.783)	yes	Qhet tau2=0.000516
+eTable 5C|Top 25|DBP F		22.343			22.34	yes	delta by unweighted least squares
+eTable 5C|Top 25|SBP F		23.357			23.36	yes	delta by unweighted least squares
+eTable 5C|Nonpalindromic|count		430			430	yes	WMH variants=13
+eTable 5C|Nonpalindromic|WMH variants		13			13	yes	
+eTable 5C|Nonpalindromic|WMH F		3.6548			3.65	yes	delta by unweighted least squares
+eTable 5C|Nonpalindromic|WMH OR	R12	1.8155	1.3187	2.4995	1.815 (1.319–2.499)	yes	Qhet tau2=2.89e-05
+eTable 5C|Nonpalindromic|WMH OR	R13	1.797	1.3727	2.3524	1.797 (1.373–2.352)	yes	Qhet tau2=1.95e-05
+eTable 5C|Nonpalindromic|DBP F		14.307			14.31	yes	delta by unweighted least squares
+eTable 5C|Nonpalindromic|SBP F		15.216			15.22	yes	delta by unweighted least squares
+eTable 5C|No 17q21.31|count		472			472	yes	WMH variants=14
+eTable 5C|No 17q21.31|WMH variants		14			14	yes	
+eTable 5C|No 17q21.31|WMH F		3.5998			3.60	yes	delta by unweighted least squares
+eTable 5C|No 17q21.31|WMH OR	R12	1.7172	1.2677	2.326	1.717 (1.268–2.326)	yes	Qhet tau2=3.51e-05
+eTable 5C|No 17q21.31|WMH OR	R13	1.6732	1.2703	2.204	1.673 (1.270–2.204)	yes	Qhet tau2=3.01e-05
+eTable 5C|No 17q21.31|DBP F		14.683			14.68	yes	delta by unweighted least squares
+eTable 5C|No 17q21.31|SBP F		15.649			15.65	yes	delta by unweighted least squares
+eTable 5C|Six regions|count		458			458	yes	WMH variants=8
+eTable 5C|Six regions|WMH variants		8			8	yes	
+eTable 5C|Six regions|WMH F		2.8139			2.81	yes	delta by unweighted least squares
+eTable 5C|Six regions|WMH OR	R12	1.6395	1.1812	2.2754	1.639 (1.181–2.275)	yes	Qhet tau2=2.81e-05
+eTable 5C|Six regions|WMH OR	R13	1.6037	1.2027	2.1385	1.604 (1.203–2.139)	yes	Qhet tau2=1.85e-05
+eTable 5C|Six regions|DBP F		14.651			14.65	yes	delta by unweighted least squares
+eTable 5C|Six regions|SBP F		15.944			15.94	yes	delta by unweighted least squares
+eTable 6A|DBP|IVW|0.000|WMH OR	R12	1.4701	1.0957	1.9723	1.470 (1.096–1.972)	yes	
+eTable 6A|DBP|IVW|0.000|WMH OR	R13	1.4851	1.1003	2.0045	1.485 (1.100–2.004)	yes	
+eTable 6A|DBP|Q|0.000|WMH OR	R12	1.6929	1.1571	2.4769	1.693 (1.157–2.477)	yes	
+eTable 6A|DBP|Q|0.000|WMH OR	R13	1.73	1.1787	2.539	1.730 (1.179–2.539)	yes	
+eTable 6A|DBP|Qhet|0.045|WMH OR	R12	1.6774	1.1629	2.4196	1.677 (1.163–2.420)	yes	
+eTable 6A|DBP|Qhet|0.045|WMH OR	R13	1.6992	1.1786	2.4496	1.699 (1.179–2.450)	yes	
+eTable 6A|DBP|Qhet|0.045|WMH F		4.2281			4.23	yes	
+eTable 6A|DBP|Qhet|0.138|WMH OR	R12	1.6787	1.1658	2.4173	1.679 (1.166–2.417)	yes	
+eTable 6A|DBP|Qhet|0.138|WMH OR	R13	1.7006	1.1817	2.4473	1.701 (1.182–2.447)	yes	
+eTable 6A|DBP|Qhet|0.138|WMH F		4.2681			4.27	yes	
+eTable 6A|SBP|IVW|0.000|WMH OR	R12	1.4825	1.1742	1.8716	1.482 (1.174–1.872)	yes	
+eTable 6A|SBP|IVW|0.000|WMH OR	R13	1.5283	1.2148	1.9229	1.528 (1.215–1.923)	yes	
+eTable 6A|SBP|Q|0.000|WMH OR	R12	1.7398	1.2649	2.3931	1.740 (1.265–2.393)	yes	
+eTable 6A|SBP|Q|0.000|WMH OR	R13	1.831	1.3505	2.4823	1.831 (1.351–2.482)	yes	
+eTable 6A|SBP|Qhet|0.045|WMH OR	R12	1.7265	1.2711	2.3451	1.727 (1.271–2.345)	yes	
+eTable 6A|SBP|Qhet|0.045|WMH OR	R13	1.8084	1.3547	2.414	1.808 (1.355–2.414)	yes	
+eTable 6A|SBP|Qhet|0.045|WMH F		3.9498			3.95	yes	
+eTable 6A|SBP|Qhet|0.042|WMH OR	R12	1.7265	1.271	2.3452	1.727 (1.271–2.345)	yes	
+eTable 6A|SBP|Qhet|0.042|WMH OR	R13	1.8084	1.3546	2.4141	1.808 (1.355–2.414)	yes	
+eTable 6A|SBP|Qhet|0.042|WMH F		3.9486			3.95	yes	
+eTable 6A|Both|IVW|0.000|WMH OR	R12	1.5062	1.1753	1.9303	1.506 (1.175–1.930)	yes	
+eTable 6A|Both|IVW|0.000|WMH OR	R13	1.497	1.1725	1.9112	1.497 (1.173–1.911)	yes	
+eTable 6A|Both|Q|0.000|WMH OR	R12	1.7872	1.2938	2.4689	1.787 (1.294–2.469)	yes	
+eTable 6A|Both|Q|0.000|WMH OR	R13	1.7732	1.3106	2.3991	1.773 (1.311–2.399)	yes	
+eTable 6A|Both|Qhet|0.045|WMH OR	R12	1.7733	1.2955	2.4272	1.773 (1.296–2.427)	yes	
+eTable 6A|Both|Qhet|0.045|WMH OR	R13	1.7576	1.3103	2.3577	1.758 (1.310–2.358)	yes	
+eTable 6A|Both|Qhet|0.045|WMH F		3.7621			3.76	yes	
+eTable 6A|Both|Qhet|0.000|r=0.00|WMH OR	R12	1.7734	1.2951	2.4285	1.773 (1.295–2.428)	yes	
+eTable 6A|Both|Qhet|0.000|r=0.00|WMH OR	R13	1.7575	1.3095	2.3588	1.758 (1.310–2.359)	yes	
+eTable 6A|Both|Qhet|0.000|r=0.75|WMH OR	R12	1.7728	1.2938	2.4293	1.773 (1.294–2.429)	yes	
+eTable 6A|Both|Qhet|0.000|r=0.75|WMH OR	R13	1.757	1.3085	2.3593	1.757 (1.309–2.359)	yes	
+eTable 7A|DBP|r=0.50|BP F	WMH	15.906			15.91	yes	
+eTable 7A|DBP|r=0.50|first-step coefficient	WMH	0.094384	-0.097444	0.28621	0.094 (−0.097 to 0.286)	yes	n=479
+eTable 7A|DBP|r=0.50|indirect OR	R12	1.0555	0.94277	1.1818	1.056 (0.943–1.182)	yes	
+eTable 7A|DBP|r=0.50|indirect OR	R13	1.0546	0.94349	1.1789	1.055 (0.943–1.179)	yes	
+eTable 7A|SBP|r=0.50|BP F	WMH	15.759			15.76	yes	
+eTable 7A|SBP|r=0.50|first-step coefficient	WMH	0.059101	-0.056355	0.17456	0.059 (−0.056 to 0.175)	yes	n=479
+eTable 7A|SBP|r=0.50|indirect OR	R12	1.0344	0.9646	1.1093	1.034 (0.965–1.109)	yes	
+eTable 7A|SBP|r=0.50|indirect OR	R13	1.0339	0.96662	1.1058	1.034 (0.967–1.106)	yes	
+eTable 7A|DBP|r=0.75|BP F	WMH	31.657			31.66	yes	
+eTable 7A|DBP|r=0.75|first-step coefficient	WMH	0.094656	-0.090134	0.27945	0.095 (−0.090 to 0.279)	yes	n=479
+eTable 7A|DBP|r=0.75|indirect OR	R12	1.0557	0.94675	1.1772	1.056 (0.947–1.177)	yes	
+eTable 7A|DBP|r=0.75|indirect OR	R13	1.0548	0.94737	1.1744	1.055 (0.947–1.174)	yes	
+eTable 7A|SBP|r=0.75|BP F	WMH	30.681			30.68	yes	
+eTable 7A|SBP|r=0.75|first-step coefficient	WMH	0.059181	-0.052085	0.17045	0.059 (−0.052 to 0.170)	yes	n=479
+eTable 7A|SBP|r=0.75|indirect OR	R12	1.0345	0.96702	1.1066	1.034 (0.967–1.107)	yes	
+eTable 7A|SBP|r=0.75|indirect OR	R13	1.0339	0.96899	1.1032	1.034 (0.969–1.103)	yes	
+eTable 7A|DBP|r=0.00|BP F	WMH	7.9728			7.97	yes	
+eTable 7A|DBP|r=0.00|first-step coefficient	WMH	0.093827	-0.11397	0.30162	0.094 (−0.114 to 0.302)	yes	n=479
+eTable 7A|DBP|r=0.00|indirect OR	R12	1.0552	0.93381	1.1924	1.055 (0.934–1.192)	yes	
+eTable 7A|DBP|r=0.00|indirect OR	R13	1.0543	0.93473	1.1892	1.054 (0.935–1.189)	yes	
+eTable 7A|SBP|r=0.00|BP F	WMH	7.9883			7.99	yes	
+eTable 7A|SBP|r=0.00|first-step coefficient	WMH	0.058952	-0.066015	0.18392	0.059 (−0.066 to 0.184)	yes	n=479
+eTable 7A|SBP|r=0.00|indirect OR	R12	1.0344	0.95915	1.1154	1.034 (0.959–1.115)	yes	
+eTable 7A|SBP|r=0.00|indirect OR	R13	1.0338	0.96127	1.1118	1.034 (0.961–1.112)	yes	
+eTable 7B|DBP|r=0.50|BP F	WMH	15.84			15.84	yes	
+eTable 7B|DBP|r=0.50|first-step coefficient	WMH	0.082623	-0.12792	0.29317	0.083 (−0.128 to 0.293)	yes	n=458
+eTable 7B|DBP|r=0.50|indirect OR	R12	1.0485	0.92691	1.1859	1.048 (0.927–1.186)	yes	
+eTable 7B|DBP|r=0.50|indirect OR	R13	1.0477	0.92979	1.1805	1.048 (0.930–1.181)	yes	
+eTable 7B|SBP|r=0.50|BP F	WMH	15.8			15.80	yes	
+eTable 7B|SBP|r=0.50|first-step coefficient	WMH	0.081407	-0.032208	0.19502	0.081 (−0.032 to 0.195)	yes	n=458
+eTable 7B|SBP|r=0.50|indirect OR	R12	1.0477	0.96966	1.1321	1.048 (0.970–1.132)	yes	
+eTable 7B|SBP|r=0.50|indirect OR	R13	1.047	0.97094	1.1289	1.047 (0.971–1.129)	yes	
+eTable 7B|DBP|r=0.75|BP F	WMH	31.564			31.56	yes	
+eTable 7B|DBP|r=0.75|first-step coefficient	WMH	0.083788	-0.1192	0.28678	0.084 (−0.119 to 0.287)	yes	n=458
+eTable 7B|DBP|r=0.75|indirect OR	R12	1.0491	0.93164	1.1815	1.049 (0.932–1.181)	yes	
+eTable 7B|DBP|r=0.75|indirect OR	R13	1.0484	0.93442	1.1762	1.048 (0.934–1.176)	yes	
+eTable 7B|SBP|r=0.75|BP F	WMH	30.579			30.58	yes	
+eTable 7B|SBP|r=0.75|first-step coefficient	WMH	0.080982	-0.028004	0.18997	0.081 (−0.028 to 0.190)	yes	n=458
+eTable 7B|SBP|r=0.75|indirect OR	R12	1.0475	0.97207	1.1287	1.047 (0.972–1.129)	yes	
+eTable 7B|SBP|r=0.75|indirect OR	R13	1.0467	0.9733	1.1256	1.047 (0.973–1.126)	yes	
+eTable 7B|DBP|r=0.00|BP F	WMH	7.9345			7.93	yes	
+eTable 7B|DBP|r=0.00|first-step coefficient	WMH	0.080068	-0.14767	0.30781	0.080 (−0.148 to 0.308)	yes	n=458
+eTable 7B|DBP|r=0.00|indirect OR	R12	1.0469	0.91621	1.1963	1.047 (0.916–1.196)	yes	
+eTable 7B|DBP|r=0.00|indirect OR	R13	1.0462	0.91932	1.1906	1.046 (0.919–1.191)	yes	
+eTable 7B|SBP|r=0.00|BP F	WMH	8.0343			8.03	yes	
+eTable 7B|SBP|r=0.00|first-step coefficient	WMH	0.082397	-0.041749	0.20654	0.082 (−0.042 to 0.207)	yes	n=458
+eTable 7B|SBP|r=0.00|indirect OR	R12	1.0483	0.96417	1.1399	1.048 (0.964–1.140)	yes	
+eTable 7B|SBP|r=0.00|indirect OR	R13	1.0476	0.96558	1.1365	1.048 (0.966–1.137)	yes	
+eTable 5A|Full set|DBP direct OR	R12	1.2158	1.0128	1.4596	1.216 (1.013–1.460)	yes	
+eTable 7C|DBP|difference OR	R12	1.1215	0.9908	1.2695	1.122 (0.991–1.270)	yes	
+eTable 7C|DBP|P	R12	0.067939			0.068	yes	
+eTable 5B|Full set|SBP direct OR	R12	1.0707	0.95749	1.1973	1.071 (0.957–1.197)	yes	
+eTable 7C|SBP|difference OR	R12	1.0431	0.99765	1.0906	1.043 (0.998–1.091)	yes	
+eTable 7C|SBP|P	R12	0.062223			0.062	yes	
+eTable 5A|Full set|DBP direct OR	R13	1.2296	1.04	1.4538	1.230 (1.040–1.454)	yes	
+eTable 7C|DBP|difference OR	R13	1.1044	0.98583	1.2372	1.104 (0.986–1.237)	yes	
+eTable 7C|DBP|P	R13	0.083313			0.083	yes	
+eTable 5B|Full set|SBP direct OR	R13	1.0601	0.96393	1.1659	1.060 (0.964–1.166)	yes	
+eTable 7C|SBP|difference OR	R13	1.0396	0.99448	1.0867	1.040 (0.994–1.087)	yes	
+eTable 7C|SBP|P	R13	0.083046			0.083	yes	
+eTable 9A|Without stroke|WMH|variants		441			441	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|Without stroke|WMH|F		3.8662			3.87	yes	
+eTable 9A|Without stroke|WMH|OR	R12	1.8106	1.3148	2.4934	1.811 (1.315–2.493)	yes	
+eTable 9A|Without stroke|WMH|OR	R13	1.8177	1.3488	2.4497	1.818 (1.349–2.450)	yes	
+eTable 9A|Without stroke|DBP|variants		441			441	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|Without stroke|DBP|F		13.902			13.90	yes	
+eTable 9A|Without stroke|DBP|OR	R12	1.1382	0.73219	1.7692	1.138 (0.732–1.769)	yes	
+eTable 9A|Without stroke|DBP|OR	R13	1.2189	0.82925	1.7916	1.219 (0.829–1.792)	yes	
+eTable 9A|Without stroke|SBP|variants		441			441	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|Without stroke|SBP|F		14.574			14.57	yes	
+eTable 9A|Without stroke|SBP|OR	R12	0.97009	0.72146	1.3044	0.970 (0.721–1.304)	yes	
+eTable 9A|Without stroke|SBP|OR	R13	0.94505	0.73147	1.221	0.945 (0.731–1.221)	yes	
+eTable 9A|With stroke|WMH|variants		460			460	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|With stroke|WMH|F		3.4278			3.43	yes	
+eTable 9A|With stroke|WMH|OR	R12	1.7114	1.1896	2.4621	1.711 (1.190–2.462)	yes	
+eTable 9A|With stroke|WMH|OR	R13	1.7253	1.2587	2.365	1.725 (1.259–2.365)	yes	
+eTable 9A|With stroke|AS|variants		460			460	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|With stroke|AS|F		3.3561			3.36	yes	
+eTable 9A|With stroke|AS|OR	R12	1.5363	1.1258	2.0965	1.536 (1.126–2.097)	yes	
+eTable 9A|With stroke|AS|OR	R13	1.5748	1.1574	2.1427	1.575 (1.157–2.143)	yes	
+eTable 9A|With stroke|DBP|variants		460			460	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|With stroke|DBP|F		14.966			14.97	yes	
+eTable 9A|With stroke|DBP|OR	R12	1.0719	0.65747	1.7476	1.072 (0.657–1.748)	yes	
+eTable 9A|With stroke|DBP|OR	R13	1.154	0.75559	1.7624	1.154 (0.756–1.762)	yes	
+eTable 9A|With stroke|SBP|variants		460			460	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|With stroke|SBP|F		12.866			12.87	yes	
+eTable 9A|With stroke|SBP|OR	R12	0.90046	0.70381	1.1521	0.900 (0.704–1.152)	yes	
+eTable 9A|With stroke|SBP|OR	R13	0.86649	0.70755	1.0611	0.866 (0.708–1.061)	yes	
+eTable 9A|WMH and stroke only|WMH|variants		34			34	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|WMH and stroke only|WMH|F		25.056			25.06	yes	
+eTable 9A|WMH and stroke only|WMH|OR	R12	1.7873	1.2729	2.5096	1.787 (1.273–2.510)	yes	
+eTable 9A|WMH and stroke only|WMH|OR	R13	1.8837	1.2956	2.7387	1.884 (1.296–2.739)	yes	
+eTable 9A|WMH and stroke only|AS|variants		34			34	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 20, BP 426
+eTable 9A|WMH and stroke only|AS|F		24.683			24.68	yes	
+eTable 9A|WMH and stroke only|AS|OR	R12	1.4634	1.0221	2.0951	1.463 (1.022–2.095)	yes	
+eTable 9A|WMH and stroke only|AS|OR	R13	1.5324	1.1112	2.1131	1.532 (1.111–2.113)	yes	
+eTable 9B|Without stroke|WMH|variants		436			436	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|Without stroke|WMH|F		3.8788			3.88	yes	
+eTable 9B|Without stroke|WMH|OR	R12	1.8559	1.3396	2.5711	1.856 (1.340–2.571)	yes	
+eTable 9B|Without stroke|WMH|OR	R13	1.8615	1.3789	2.513	1.862 (1.379–2.513)	yes	
+eTable 9B|Without stroke|DBP|variants		436			436	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|Without stroke|DBP|F		14.783			14.78	yes	
+eTable 9B|Without stroke|DBP|OR	R12	1.1441	0.6747	1.9401	1.144 (0.675–1.940)	yes	
+eTable 9B|Without stroke|DBP|OR	R13	1.2155	0.78659	1.8781	1.215 (0.787–1.878)	yes	
+eTable 9B|Without stroke|SBP|variants		436			436	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|Without stroke|SBP|F		15.706			15.71	yes	
+eTable 9B|Without stroke|SBP|OR	R12	0.9926	0.70032	1.4069	0.993 (0.700–1.407)	yes	
+eTable 9B|Without stroke|SBP|OR	R13	0.96266	0.72024	1.2867	0.963 (0.720–1.287)	yes	
+eTable 9B|With stroke|WMH|variants		457			457	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|With stroke|WMH|F		3.506			3.51	yes	
+eTable 9B|With stroke|WMH|OR	R12	1.7671	1.2275	2.544	1.767 (1.228–2.544)	yes	
+eTable 9B|With stroke|WMH|OR	R13	1.7786	1.304	2.4261	1.779 (1.304–2.426)	yes	
+eTable 9B|With stroke|AIS|variants		457			457	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|With stroke|AIS|F		3.4733			3.47	yes	
+eTable 9B|With stroke|AIS|OR	R12	1.4257	1.1233	1.8097	1.426 (1.123–1.810)	yes	
+eTable 9B|With stroke|AIS|OR	R13	1.4268	1.1363	1.7915	1.427 (1.136–1.792)	yes	
+eTable 9B|With stroke|DBP|variants		457			457	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|With stroke|DBP|F		15.097			15.10	yes	
+eTable 9B|With stroke|DBP|OR	R12	1.1468	0.68906	1.9086	1.147 (0.689–1.909)	yes	
+eTable 9B|With stroke|DBP|OR	R13	1.2145	0.78553	1.8779	1.215 (0.786–1.878)	yes	
+eTable 9B|With stroke|SBP|variants		457			457	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|With stroke|SBP|F		12.925			12.93	yes	
+eTable 9B|With stroke|SBP|OR	R12	0.89934	0.68112	1.1875	0.899 (0.681–1.187)	yes	
+eTable 9B|With stroke|SBP|OR	R13	0.87471	0.69341	1.1034	0.875 (0.693–1.103)	yes	
+eTable 9B|WMH and stroke only|WMH|variants		36			36	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|WMH and stroke only|WMH|F		24.756			24.76	yes	
+eTable 9B|WMH and stroke only|WMH|OR	R12	1.8109	1.3217	2.4812	1.811 (1.322–2.481)	yes	
+eTable 9B|WMH and stroke only|WMH|OR	R13	1.9002	1.3356	2.7033	1.900 (1.336–2.703)	yes	
+eTable 9B|WMH and stroke only|AIS|variants		36			36	yes	pruning rebuilt from EUR panel: kept WMH 15, stroke 21, BP 421
+eTable 9B|WMH and stroke only|AIS|F		25.624			25.62	yes	
+eTable 9B|WMH and stroke only|AIS|OR	R12	1.301	1.0173	1.6638	1.301 (1.017–1.664)	yes	
+eTable 9B|WMH and stroke only|AIS|OR	R13	1.3371	1.0804	1.6547	1.337 (1.080–1.655)	yes	
+eTable 10|DBP total	Dementia	1.0225	0.95338	1.0966	1.022 (0.953–1.097)	yes	n=446
+eTable 10|DBP total	AD	0.95777	0.87771	1.0451	0.958 (0.878–1.045)	yes	n=446
+eTable 10|DBP total	Stroke	1.4851	1.3927	1.5836	1.485 (1.393–1.584)	yes	n=446
+eTable 10|SBP total	Dementia	0.9749	0.93435	1.0172	0.975 (0.934–1.017)	yes	n=441
+eTable 10|SBP total	AD	0.93668	0.89118	0.9845	0.937 (0.891–0.984)	yes	n=441
+eTable 10|SBP total	Stroke	1.2928	1.2451	1.3424	1.293 (1.245–1.342)	yes	n=441
+eTable 10|WMH, marginal	Dementia	1.2743	1.0669	1.522	1.274 (1.067–1.522)	yes	n=16
+eTable 10|WMH, marginal	AD	1.1519	0.92785	1.43	1.152 (0.928–1.430)	yes	n=16
+eTable 10|WMH, marginal	Stroke	1.128	0.97104	1.3104	1.128 (0.971–1.310)	yes	n=16
+eTable 10|DBP|Full set|WMH OR	Dementia	1.2376	1.0392	1.4739	1.238 (1.039–1.474)	yes	Qhet tau2=6.07e-05
+eTable 10|DBP|Full set|WMH OR	AD	1.1458	0.90244	1.4548	1.146 (0.902–1.455)	yes	Qhet tau2=0.000102
+eTable 10|DBP|Full set|WMH OR	Stroke	1.3175	1.072	1.6193	1.318 (1.072–1.619)	yes	Qhet tau2=6.96e-05
+eTable 10|SBP|Full set|WMH OR	Dementia	1.3206	1.1286	1.5453	1.321 (1.129–1.545)	yes	Qhet tau2=6.77e-05
+eTable 10|SBP|Full set|WMH OR	AD	1.2526	0.96608	1.624	1.253 (0.966–1.624)	yes	Qhet tau2=7.66e-05
+eTable 10|SBP|Full set|WMH OR	Stroke	1.3031	1.0699	1.5872	1.303 (1.070–1.587)	yes	Qhet tau2=6.96e-05
+eTable 10|DBP+SBP|Full set|WMH OR	Dementia	1.2896	1.1063	1.5034	1.290 (1.106–1.503)	yes	Qhet tau2=6.87e-05
+eTable 10|DBP+SBP|Full set|WMH OR	AD	1.2094	0.95674	1.5289	1.209 (0.957–1.529)	yes	Qhet tau2=8.78e-05
+eTable 10|DBP+SBP|Full set|WMH OR	Stroke	1.3325	1.0677	1.663	1.333 (1.068–1.663)	yes	Qhet tau2=6.32e-05
+eTable 10|DBP|Full set|indirect OR	Dementia	1.0381	1.0056	1.0717	1.038 (1.006–1.072)	yes	first-step IVW n=454
+eTable 10|DBP|Full set|indirect OR	AD	1.0242	0.98119	1.0691	1.024 (0.981–1.069)	yes	first-step IVW n=454
+eTable 10|DBP|Full set|indirect OR	Stroke	1.0496	1.0117	1.0889	1.050 (1.012–1.089)	yes	first-step IVW n=454
+eTable 10|SBP|Full set|indirect OR	Dementia	1.0257	1.0071	1.0446	1.026 (1.007–1.045)	yes	first-step IVW n=449
+eTable 10|SBP|Full set|indirect OR	AD	1.0208	0.99389	1.0484	1.021 (0.994–1.048)	yes	first-step IVW n=449
+eTable 10|SBP|Full set|indirect OR	Stroke	1.0245	1.0052	1.0441	1.024 (1.005–1.044)	yes	first-step IVW n=449
+eTable 12|DBP total|OR	UKB	1.2501	1.0164	1.5377	1.250 (1.016–1.538)	yes	n=406
+eTable 12|DBP total|variants	UKB	406			406	yes	
+eTable 12|SBP total|OR	UKB	1.281	1.1379	1.442	1.281 (1.138–1.442)	yes	n=402
+eTable 12|SBP total|variants	UKB	402			402	yes	
+eTable 12|WMH, marginal|OR	UKB	1.7602	1.2159	2.5483	1.760 (1.216–2.548)	yes	n=15
+eTable 12|WMH, marginal|variants	UKB	15			15	yes	
+eTable 12|DBP|Full set|WMH OR	UKB	1.6996	1.1254	2.5666	1.700 (1.125–2.567)	yes	Qhet tau2=0.000211
+eTable 12|DBP|Full set|count	UKB	369			369	yes	WMH variants=14
+eTable 12|SBP|Full set|WMH OR	UKB	1.753	1.2188	2.5214	1.753 (1.219–2.521)	yes	Qhet tau2=2.51e-05
+eTable 12|SBP|Full set|count	UKB	371			371	yes	WMH variants=14
+eTable 12|DBP+SBP|Full set|WMH OR	UKB	1.8254	1.2755	2.6124	1.825 (1.276–2.612)	yes	Qhet tau2=0.00012
+eTable 12|DBP+SBP|Full set|count	UKB	428			428	yes	WMH variants=14
+eTable 12|DBP|Full set|indirect OR	UKB	1.0976	1.0097	1.1932	1.098 (1.010–1.193)	yes	first-step IVW n=454
+eTable 12|SBP|Full set|indirect OR	UKB	1.0526	1.0088	1.0982	1.053 (1.009–1.098)	yes	first-step IVW n=449
+eTable 12|joint|DBP|r=0.50|indirect OR	UKB	1.0584	0.93545	1.1976	1.058 (0.935–1.198)	yes	
+eTable 12|joint|SBP|r=0.50|indirect OR	UKB	1.0362	0.96639	1.1111	1.036 (0.966–1.111)	yes	
+eTable 14|first step|MAP coefficient	WMH	0.12364	0.057006	0.19028	0.124 (0.057–0.190)	yes	n=509, P=0.0009
+eTable 14|first step|MAP F	WMH	33.638			33.64	yes	
+eTable 14|first step|variants	WMH	509			509	yes	
+eTable 14|first step|PP coefficient	WMH	-0.044264	-0.12054	0.032007	−0.044 (−0.121 to 0.032)	yes	n=509, P=0.2409
+eTable 14|first step|PP F	WMH	34.48			34.48	yes	
+eTable 14|second step|WMH OR	R13	1.8822	1.3883	2.5518	1.882 (1.388–2.552)	yes	n=481, WMH=16
+eTable 14|second step|variants	R13	481			481	yes	
+eTable 14|second step|WMH F	R13	3.6183			3.62	yes	
+eTable 14|second step|WMH OR	UKB	1.9019	1.3488	2.682	1.902 (1.349–2.682)	yes	n=455, WMH=15
+eTable 14|second step|variants	UKB	455			455	yes	
+eTable 14|second step|WMH F	UKB	3.7078			3.71	yes	
+eTable 14|second step|MAP F	R13	21.91			21.91	yes	
+eTable 14|second step|PP F	R13	30.647			30.65	yes	
+eTable 14|second step|MAP F	UKB	22.397			22.40	yes	
+eTable 14|second step|PP F	UKB	30.655			30.66	yes	
+eTable 14|indirect|MAP	R13	1.0813	1.0211	1.1451	1.081 (1.021–1.145)	yes	P=0.0099
+eTable 14|indirect|MAP	UKB	1.0827	1.0265	1.1421	1.083 (1.026–1.142)	yes	P=0.0055
+eTable 14|indirect|PP	R13	0.97239	0.92296	1.0245	0.972 (0.923–1.024)	yes	P=0.2771
+eTable 14|indirect|PP	UKB	0.97194	0.92631	1.0198	0.972 (0.926–1.020)	yes	P=0.2321
+eTable 14|ratio of indirect ORs	R13	1.112	1.0017	1.2345	1.112 (1.002–1.234)	yes	P=0.0467
+eTable 14|ratio of indirect ORs	UKB	1.114	1.0142	1.2235	1.114 (1.014–1.224)	yes	P=0.0261
+eTable 15B|Full/Top100|indirect|MAP	R13	1.0648	1.0015	1.1322	1.065 (1.001–1.132)	yes	P=0.0451
+eTable 15B|Full/Top100|indirect|MAP	UKB	1.0748	1.0169	1.1358	1.075 (1.017–1.136)	yes	P=0.0131
+eTable 15B|Top100/Full|indirect|MAP	R13	1.0596	0.99496	1.1285	1.060 (0.995–1.128)	yes	P=0.0695
+eTable 15B|Top100/Full|indirect|MAP	UKB	1.0606	0.99727	1.128	1.061 (0.997–1.128)	yes	P=0.0601
+eTable 15B|Top100/Top100|indirect|MAP	R13	1.0476	0.99124	1.1072	1.048 (0.991–1.107)	yes	P=0.0945
+eTable 15B|Top100/Top100|indirect|MAP	UKB	1.0548	0.9987	1.1141	1.055 (0.999–1.114)	yes	P=0.0551
+eTable 15B|Full/Top100|second step|WMH F	R13	10.613			10.61	yes	
+eTable 15B|Full/Top100|second step|WMH F	UKB	11.083			11.08	yes	
+eTable 15B|Top100/Top100|first step|MAP coefficient	WMH	0.091575	-0.0016029	0.18475	0.092 (−0.002 to 0.185)	yes	n=100, P=0.0537
+eTable 8B|DBP alone|LDSC	R13	1.0963	1.0263	1.1711	1.096 (1.026–1.171)	yes	
+eTable 8B|SBP alone|LDSC	R13	1.0549	1.0188	1.0922	1.055 (1.019–1.092)	yes	
+eTable 8B|DBP at fixed SBP|LDSC	R13	1.0534	0.94731	1.1713	1.053 (0.947–1.171)	yes	
+eTable 8B|SBP at fixed DBP|LDSC	R13	1.0333	0.96928	1.1016	1.033 (0.969–1.102)	yes	
+eTable 8B|DBP alone|LDSC	R12	1.0943	1.0266	1.1665	1.094 (1.027–1.167)	yes	
+eTable 8B|SBP alone|LDSC	R12	1.0507	1.016	1.0866	1.051 (1.016–1.087)	yes	
+eTable 8B|DBP at fixed SBP|LDSC	R12	1.0546	0.94653	1.1749	1.055 (0.947–1.175)	yes	
+eTable 8B|SBP at fixed DBP|LDSC	R12	1.034	0.96715	1.1056	1.034 (0.967–1.106)	yes	
+eTable 13B|DBP|GERA first-step coefficient	WMH	0.16727	-0.027259	0.36181	0.167 (−0.027 to 0.362)	yes	n=19
+eTable 13B|SBP|GERA first-step coefficient	WMH	0.086662	-0.059669	0.23299	0.087 (−0.060 to 0.233)	yes	n=25
+eTable 13B|DBP|GERA indirect OR	R12	1.0903	0.97087	1.2244	1.090 (0.971–1.224)	yes	delta, independent steps, normal quantile
+eTable 13B|DBP|GERA indirect OR	R13	1.0927	0.97089	1.2297	1.093 (0.971–1.230)	yes	delta, independent steps, normal quantile
+eTable 13B|SBP|GERA indirect OR	R12	1.0485	0.96424	1.14	1.048 (0.964–1.140)	yes	delta, independent steps, normal quantile
+eTable 13B|SBP|GERA indirect OR	R13	1.0527	0.96222	1.1517	1.053 (0.962–1.152)	yes	delta, independent steps, normal quantile

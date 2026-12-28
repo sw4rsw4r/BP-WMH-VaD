@@ -1,4 +1,4 @@
-# Table S15. Sensitivity to GWAS estimation error correlations
+# eTable 8. Sensitivity to GWAS estimation error correlations
 
 The primary analysis, instrument sets and Figures 1–2 are unchanged. This sensitivity analysis replaces the assumed error correlations with estimates derived from [LDSC v1.0.1](https://github.com/bulik/ldsc/tree/2fdeeb3b44379408794154993dbd6101b8946b7e). It covers the full DBP and SBP models in FinnGen releases 13 and 12. These releases overlap. UK Biobank outcome models and the exploratory MAP and PP analysis are outside this check.
 
@@ -61,4 +61,4 @@ Each pair used a separate unconstrained `ldsc.py --rg` fit with the standard two
 
 The original correlation was 0.50 between DBP and SBP and zero for the other pairs. Each refit used the appropriate subset of the pairwise matrix, checked for positive definiteness. For each variant, the off-diagonal sampling covariance was the estimated correlation times the two reported standard errors. The diagonal variances were unchanged. The outcome model included covariances with the matching FinnGen release.
 
-For single-pressure estimates, step 1 retained the original IVW coefficient and step 2 used Qhet. Joint models used Qhet in both steps, with 479 BP variants at step 1 and 473 variants at step 2 (Table S7A). The paired autosome jackknife kept instrument membership and error correlations fixed and used the t distribution with 21 degrees of freedom. Confidence limits exclude uncertainty in the correlations. The approximation assumes a common correlation across instruments. Residual stratification, heterogeneity across cohorts and imperfect matching of Finnish and reference LD may affect the intercepts.
+For single-pressure estimates, step 1 retained the original IVW coefficient and step 2 used Qhet. Joint models used Qhet in both steps, with 479 BP variants at step 1 and 473 variants at step 2 (eTable 7A). The paired autosome jackknife kept instrument membership and error correlations fixed and used the t distribution with 21 degrees of freedom. Confidence limits exclude uncertainty in the correlations. The approximation assumes a common correlation across instruments. Residual stratification, heterogeneity across cohorts and imperfect matching of Finnish and reference LD may affect the intercepts.

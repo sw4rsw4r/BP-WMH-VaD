@@ -1,4 +1,4 @@
-# Table S4C. Fit the original FinnGen R13 MR-Egger and weighted-median
+# eTable 4C. Fit the original FinnGen R13 MR-Egger and weighted-median
 # models with the archived ordering of the harmonized WMH instruments.
 suppressPackageStartupMessages(library(MendelianRandomization))
 script <- sub("^--file=", "", grep("^--file=", commandArgs(FALSE), value = TRUE))

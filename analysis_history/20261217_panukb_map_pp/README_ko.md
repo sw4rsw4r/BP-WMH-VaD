@@ -56,7 +56,7 @@
 
 [기본 추정치](results/main.tsv) · [민감도 분석](results/sensitivity.tsv) · [단계별 변이 제한](results/stage_split.tsv) · [약한 도구변수 진단](results/strict_AR.tsv) · [모형별 변이](results/model_variants.tsv) · [분석 행렬](results/matrix.tsv) · [잭나이프 반복](results/jackknife.tsv) · [검산](results/R_check.tsv)
 
-[저장한 분석 행렬](results/matrix.tsv)로 S13과 S14를 다시 계산할 때는 이 폴더에서 `python fit.py`, `python sensitivity_check.py`, `Rscript --vanilla check.R`만 실행한다. Python에서 pyliftover를 설치해야 한다. 보충표 S14의 공통 변이 비교는 `sensitivity.tsv`의 `common_all` 행이다. 기존 DBP와 SBP를 변환한 별도 탐색 분석은 이 표에 사용하지 않았다.
+[저장한 분석 행렬](results/matrix.tsv)로 eTable 14와 15를 다시 계산할 때는 이 폴더에서 `python fit.py`, `python sensitivity_check.py`, `Rscript --vanilla check.R`만 실행한다. Python에서 pyliftover를 설치해야 한다. eTable 15의 공통 변이 비교는 `sensitivity.tsv`의 `common_all` 행이다. 기존 DBP와 SBP를 변환한 별도 탐색 분석은 이 표에 사용하지 않았다.
 
 원자료부터 준비할 때는 아래 순서를 따른다. `metadata.py`가 저장소의 `data/GWAS/pan_ukb_20261217` 폴더와 `source.json`을 생성한다. `fetch_ukb.py`는 10월의 조회 모듈을 불러와 GCST90473240의 tabix 색인이 없으면 내려받는다. 이전에 받은 UKB 자료와 12월 16일의 행별 조회 결과를 재사용한다. 필요한 원자료 경로는 [공통 입력 설정](../20261216_reviewer_analyses/scripts/common.py)에 있다. 1000 Genomes EUR 참조 패널과 사용자 홈의 `.pyliftover/hg19ToHg38.over.chain.gz`를 먼저 준비한다. 원자료와 색인을 갖춘 경우 첫 두 명령은 생략할 수 있다.
 

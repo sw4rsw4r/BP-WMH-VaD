@@ -33,7 +33,7 @@ def main():
 
 
 def cohort_table(finngen, ukb):
-    """Table S11. Retain the intervals and instrument counts of each fit."""
+    """eTable 12. Retain the intervals and instrument counts of each fit."""
     keys = ["analysis", "exposure"]
     order = [
         ("B_total", "DBP"), ("B_total", "SBP"), ("B_marginal_WMH", "WMH"),
