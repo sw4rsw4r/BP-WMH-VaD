@@ -14,8 +14,8 @@ The manuscript *White matter hyperintensities may partly mediate the association
 |---|---|---|
 | `20261112_claude_if_checks` | FinnGen R13 lookup matched by GRCh38 chromosome, position and both alleles, with an allele-frequency check for A/T and C/G variants. `archive_20261112/` keeps the superseded November run. | Harmonization (Methods) |
 | `20261215_bp_wmh_mvmr` | Instrument selection, two-step and multivariable MR (IVW, Q and Qhet), conditional F statistics, chromosome jackknife and total-minus-direct contrasts. `weak/` holds the Anderson–Rubin projections and the independent R check of 208 Q and Qhet fits. `results/figure1.tsv` and `results/figure2.tsv` feed the figures. | Figures 1–2, Table 2, eTables 1 and 3–7 |
-| `20261027_if_upgrade_checks` | Sample-overlap bias bounds for the first step and an early UK Biobank F01 lookup | eTable 2A |
-| `20261104_method_robust_twostep` | Alternative first-step estimators (weighted median, penalized and robust IVW) | eTable 2B |
+| `20261027_if_upgrade_checks` | Sample-overlap bias bounds for the first step and an early UK Biobank F01 lookup | eTable 2 |
+| `20261104_method_robust_twostep` | Indirect estimates with alternative first-step estimators (weighted median, penalized and robust IVW) | Earlier check, not reported |
 | `20261105_indirect_dependence_bound` | Bound on the product interval under correlated errors between steps | Earlier check, not reported |
 | `20261216_reviewer_analyses` | Genetic liability to stroke (GIGASTROKE), other FinnGen outcomes, pleiotropy-robust multivariable estimators (MendelianRandomization 0.10.0), cohort-specific FinnGen R13 and UK Biobank estimates, a second WMH analysis and a first step from GERA | Table 2, eTables 9–13 |
 | `20261217_panukb_map_pp` | Post hoc analysis using the Pan-UK Biobank MAP and PP GWAS | Table 2, eTables 14–15 |
